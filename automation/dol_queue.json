@@ -6,7 +6,7 @@
     "path": "direct",
     "detail": "https://flag.dol.gov/processingtimes"
   },
-  "source_note": "Source: U.S. Department of Labor, Office of Foreign Labor Certification - Processing Times (flag.dol.gov/processingtimes). PERM figures as published by DOL as of October 31, 2026; prevailing wage determination (ETA-9141) figures as published by DOL as of October 31, 2026. DOL publishes these numbers on its own schedule and its page is the authoritative record; the figures shown here are a mirror of it.",
+  "source_note": "Source: U.S. Department of Labor, Office of Foreign Labor Certification - Processing Times (flag.dol.gov/processingtimes). PERM figures as published by DOL as of October 31, 2026; prevailing wage determination (ETA-9141) figures as published by DOL as of November 30, 2026. DOL publishes these numbers on its own schedule and its page is the authoritative record; the figures shown here are a mirror of it.",
   "perm": {
     "as_of": "2026-10-31",
     "as_of_raw": "10/31/2026",
@@ -30,14 +30,14 @@
     "average_calendar_days": {}
   },
   "prevailing_wage": {
-    "as_of": "2026-10-31",
-    "as_of_raw": "10/31/2026",
+    "as_of": "2026-11-30",
+    "as_of_raw": "11/30/2026",
     "queues": {
       "CW-1": {
         "oews_receipt": {
-          "month": "2026-09",
-          "month_label": "September 2026",
-          "raw": "September 2026"
+          "month": "2026-10",
+          "month_label": "October 2026",
+          "raw": "October 2026"
         },
         "non_oews_receipt": {
           "month": null,
@@ -47,9 +47,9 @@
       },
       "H-1B": {
         "oews_receipt": {
-          "month": "2026-07",
-          "month_label": "July 2026",
-          "raw": "July 2026"
+          "month": "2026-08",
+          "month_label": "August 2026",
+          "raw": "August 2026"
         },
         "non_oews_receipt": {
           "month": "2026-07",
@@ -59,9 +59,9 @@
       },
       "H-2B": {
         "oews_receipt": {
-          "month": "2026-09",
-          "month_label": "September 2026",
-          "raw": "September 2026"
+          "month": "2026-10",
+          "month_label": "October 2026",
+          "raw": "October 2026"
         },
         "non_oews_receipt": {
           "month": null,
@@ -89,16 +89,16 @@
         "raw": "September 2026"
       },
       "PERM": {
-        "month": "2026-08",
-        "month_label": "August 2026",
-        "raw": "August 2026"
+        "month": "2026-09",
+        "month_label": "September 2026",
+        "raw": "September 2026"
       }
     },
     "center_director_reviews": {
       "CW-1": {
-        "month": "2026-09",
-        "month_label": "September 2026",
-        "raw": "September 2026"
+        "month": null,
+        "month_label": null,
+        "raw": "--"
       },
       "H-1B": {
         "month": "2026-10",
@@ -120,142 +120,136 @@
       "CW-1": {
         "by_receipt_month": [
           {
-            "month": "2026-06",
-            "month_label": "June 2026",
+            "month": "2026-07",
+            "month_label": "July 2026",
             "remaining_requests": 1,
             "raw": "1"
           },
           {
-            "month": "2026-07",
-            "month_label": "July 2026",
-            "remaining_requests": 3,
-            "raw": "3"
-          },
-          {
             "month": "2026-08",
             "month_label": "August 2026",
-            "remaining_requests": 3,
-            "raw": "3"
+            "remaining_requests": 0,
+            "raw": "0"
           },
           {
             "month": "2026-09",
             "month_label": "September 2026",
-            "remaining_requests": 24,
-            "raw": "24"
+            "remaining_requests": 5,
+            "raw": "5"
           },
           {
             "month": "2026-10",
             "month_label": "October 2026",
-            "remaining_requests": 106,
-            "raw": "106"
+            "remaining_requests": 36,
+            "raw": "36"
+          },
+          {
+            "month": "2026-11",
+            "month_label": "November 2026",
+            "remaining_requests": 101,
+            "raw": "101"
           }
         ],
-        "total_remaining_requests": 137
+        "total_remaining_requests": 143
       },
       "H-1B": {
         "by_receipt_month": [
           {
-            "month": "2026-06",
-            "month_label": "June 2026",
+            "month": "2026-07",
+            "month_label": "July 2026",
             "remaining_requests": 2,
             "raw": "2"
           },
           {
-            "month": "2026-07",
-            "month_label": "July 2026",
-            "remaining_requests": 20,
-            "raw": "20"
-          },
-          {
             "month": "2026-08",
             "month_label": "August 2026",
-            "remaining_requests": 191,
-            "raw": "191"
+            "remaining_requests": 70,
+            "raw": "70"
           },
           {
             "month": "2026-09",
             "month_label": "September 2026",
-            "remaining_requests": 200,
-            "raw": "200"
+            "remaining_requests": 199,
+            "raw": "199"
           },
           {
             "month": "2026-10",
             "month_label": "October 2026",
-            "remaining_requests": 162,
-            "raw": "162"
+            "remaining_requests": 161,
+            "raw": "161"
+          },
+          {
+            "month": "2026-11",
+            "month_label": "November 2026",
+            "remaining_requests": 172,
+            "raw": "172"
           }
         ],
-        "total_remaining_requests": 575
+        "total_remaining_requests": 604
       },
       "H-2B": {
         "by_receipt_month": [
           {
-            "month": "2026-07",
-            "month_label": "July 2026",
-            "remaining_requests": 1,
-            "raw": "1"
-          },
-          {
-            "month": "2026-08",
-            "month_label": "August 2026",
-            "remaining_requests": 1,
-            "raw": "1"
-          },
-          {
             "month": "2026-09",
             "month_label": "September 2026",
-            "remaining_requests": 218,
-            "raw": "218"
+            "remaining_requests": 21,
+            "raw": "21"
           },
           {
             "month": "2026-10",
             "month_label": "October 2026",
-            "remaining_requests": 3239,
-            "raw": "3,239"
+            "remaining_requests": 315,
+            "raw": "315"
+          },
+          {
+            "month": "2026-11",
+            "month_label": "November 2026",
+            "remaining_requests": 2,
+            "raw": "2.242"
           }
         ],
-        "total_remaining_requests": 3459
+        "total_remaining_requests": 338
       },
       "PERM": {
         "by_receipt_month": [
           {
-            "month": "2026-05",
-            "month_label": "May 2026",
-            "remaining_requests": 12,
-            "raw": "12"
-          },
-          {
             "month": "2026-06",
             "month_label": "June 2026",
-            "remaining_requests": 30,
-            "raw": "30"
+            "remaining_requests": 7,
+            "raw": "7"
           },
           {
             "month": "2026-07",
             "month_label": "July 2026",
-            "remaining_requests": 1346,
-            "raw": "1,346"
+            "remaining_requests": 100,
+            "raw": "100"
           },
           {
             "month": "2026-08",
             "month_label": "August 2026",
-            "remaining_requests": 14925,
-            "raw": "14,925"
+            "remaining_requests": 5090,
+            "raw": "5,090"
           },
           {
             "month": "2026-09",
             "month_label": "September 2026",
-            "remaining_requests": 14400,
-            "raw": "14,400"
+            "remaining_requests": 14365,
+            "raw": "14,365"
           },
           {
             "month": "2026-10",
             "month_label": "October 2026",
-            "remaining_requests": 13179,
-            "raw": "13,179"
+            "remaining_requests": 13123,
+            "raw": "13,123"
+          },
+          {
+            "month": "2026-11",
+            "month_label": "November 2026",
+            "remaining_requests": 11199,
+            "raw": "11,199"
           }
         ],
-        "total_remaining_requests": 43892
+        "total_remaining_requests": 43884
       }
     }
   },
@@ -268,6 +262,6 @@
     "prevailing_wage.queues.H-2B.non_oews_receipt is null: DOL published '--', which is not a 'Month YYYY' value."
   ],
   "parse_ok": true,
-  "fetched_at": "2026-11-11T19:44:00Z",
-  "content_digest": "sha256:79a320a2b6028344bcc0c4aa9eee80827002fb6ca3bb4d8931dc9b7b1beb88bb"
+  "fetched_at": "2026-12-03T15:09:12Z",
+  "content_digest": "sha256:173f5b08ac571f5a571927831f3834db383d240babda06988c7c063c7af89eb6"
 }
