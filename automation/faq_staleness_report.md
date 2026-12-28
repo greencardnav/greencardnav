@@ -1,29 +1,34 @@
-# FAQ staleness report - 2026-12-21
+# FAQ staleness report - 2026-12-28
 
 Scanned 29 dates across 37 regions of faq.html (16 in volatility flags). Verification stamp: 2026-08-28. Network watches: 19.
 
-**17 ACTION, 8 WATCH** (1 new or escalated, 24 still open)
+**18 ACTION, 8 WATCH** (2 new or escalated, 24 still open)
 
 ACTION = an answer is now wrong, a rule moved, or a check has been failing. SOON = inside the horizon. WATCH = a window opened or a page changed. GAP = could not be checked.
 
 ## New or escalated since the last run
 
+### ACTION
+
+- **cfr-8-214-nonimmigrants: unwatched rule touching 8 CFR 214 (2026-12-22)** - [`#mod-h1b-life`](faq.html#mod-h1b-life)
+  Rule 2026-26100, RIN 1615-AD28. Removal of Regulations Relating to the Irish Peace Process Cultural Exchange and Training Program | Relevance: amends 214.1(a), which the FAQ cites; subject unclear (in=none out=none) so treated as relevant | https://www.federalregister.gov/documents/2026/12/22/2026-26100/removal-of-regulations-relating-to-the-irish-peace-process-cultural-exchange-and-training-program
+
 ### WATCH
 
-- **uscis-h1b-registration-page: archived page content changed (capture 20261216030658)** - [`#q-my-offer-has-stock-and-bonuses-does-that-raise-my-wa`](faq.html#q-my-offer-has-stock-and-bonuses-does-that-raise-my-wa)
-  USCIS H-1B electronic registration process page - where FY selection counts are announced. Digest BNBMGDNXJV3U -> 7LEH4LWJ7EKL. May be cosmetic. https://web.archive.org/web/20261216030658/uscis.gov/working-in-the-united-states/temporary-workers/h-1b-specialty-occupations/h-1b-electronic-registration-process
+- **uscis-h1b-registration-page: archived page content changed (capture 20261225224023)** - [`#q-my-offer-has-stock-and-bonuses-does-that-raise-my-wa`](faq.html#q-my-offer-has-stock-and-bonuses-does-that-raise-my-wa)
+  USCIS H-1B electronic registration process page - where FY selection counts are announced. Digest BNBMGDNXJV3U -> WNMFRGQWSXRS. May be cosmetic. https://web.archive.org/web/20261225224023/uscis.gov/working-in-the-united-states/temporary-workers/h-1b-specialty-occupations/h-1b-electronic-registration-process
 
 ## Still open
 
 ### ACTION
 
-- **2026-09-03 (PASSED 109 days ago, flag)** - [`#mod-f1`](faq.html#mod-f1) (faq.html:808) _(since 2026-09-02)_
+- **2026-09-03 (PASSED 116 days ago, flag)** - [`#mod-f1`](faq.html#mod-f1) (faq.html:808) _(since 2026-09-02)_
   A hearing was noticed for September 3, 2026, but the government asked for more time to respond.
 
-- **Litigation status is 111 days old (limit 14)** - [`#mod-f1`](faq.html#mod-f1) _(since 2026-09-21)_
+- **Litigation status is 118 days old (limit 14)** - [`#mod-f1`](faq.html#mod-f1) _(since 2026-09-21)_
   faq.html says the docket was last checked on 2026-09-01. This is the fastest-moving fact on the site. Re-read the docket and update the date, even if nothing changed.
 
-- **Verification stamp is 115 days old (limit 90)** _(since 2026-12-01)_
+- **Verification stamp is 122 days old (limit 90)** _(since 2026-12-01)_
   faq.html says answers were last checked against primary sources on 2026-08-28. Re-verify and update the stamp.
 
 - **cfr-20-655-lca: unwatched rule touching 20 CFR 655, 20 CFR 656 (2026-12-11)** - [`#q-my-offer-has-stock-and-bonuses-does-that-raise-my-wa`](faq.html#q-my-offer-has-stock-and-bonuses-does-that-raise-my-wa) _(since 2026-12-15)_
@@ -59,7 +64,7 @@ ACTION = an answer is now wrong, a rule moved, or a check has been failing. SOON
 - **h1b-supplemental-fee: new Federal Register document under RIN 1615-AD20** _(since 2026-09-14)_
   Baseline Proposed Rule 2026-17324 (2026-08-25), count 1 -> now Proposed Rule C1-2026-17324 (2026-09-10), count 2.  | Fee for Certain H-1B Petitions | https://www.federalregister.gov/documents/2026/09/10/C1-2026-17324/fee-for-certain-h-1b-petitions
 
-- **litigation-presidents-alliance: not checked (8 consecutive failures)** - [`#mod-f1`](faq.html#mod-f1) _(since 2026-11-02)_
+- **litigation-presidents-alliance: not checked (9 consecutive failures)** - [`#mod-f1`](faq.html#mod-f1) _(since 2026-11-02)_
   HTTPError: HTTP Error 401: Unauthorized - at or past the 3-failure limit, so this is now an ACTION.
 
 - **pres-nonimmigrant: new Executive Order (2026-09-23)** - [`#mod-h1b-life`](faq.html#mod-h1b-life) _(since 2026-09-28)_
@@ -76,7 +81,7 @@ ACTION = an answer is now wrong, a rule moved, or a check has been failing. SOON
 - **cfr-8-214-nonimmigrants: unwatched rule touching 20 CFR 655, 8 CFR 214 (2026-12-11)** - [`#mod-h1b-life`](faq.html#mod-h1b-life) _(since 2026-12-15)_
   Rule 2026-25257, RIN 1205-AC35,1615-AD27. Exercise of Time-Limited Authority To Increase the Fiscal Year 2027 Numerical Limitation for the H-2B Temporary Nonagric | Relevance: amends 214.2(h), which the FAQ cites, BUT the subject is h-2b - an adjacent program sharing the same part, most likely not about this site's readers | https://www.federalregister.gov/documents/2026/12/11/2026-25257/exercise-of-time-limited-authority-to-increase-the-fiscal-year-2027-numerical-limitation-for-the
 
-- **h1b-supplemental-fee: comment period closed 2026-09-24 (88 days ago)** _(since 2026-09-02)_
+- **h1b-supplemental-fee: comment period closed 2026-09-24 (95 days ago)** _(since 2026-09-02)_
   A final rule can issue at any time. Proposed rule only. Comments close 2026-09-24. If it finalizes, the fee becomes a live planning number rather than a proposal, and any answer that calls it proposed goes stale. Currently not cited in any FAQ answer, so this watch is forward-looking.
 
 - **pres-entry-restriction: 1 further presidential document(s) matched the term but not the title gate** - [`#q-my-visa-stamp-expired-can-i-drive-to-canada-for-the`](faq.html#q-my-visa-stamp-expired-can-i-drive-to-canada-for-the) _(since 2026-09-28)_
