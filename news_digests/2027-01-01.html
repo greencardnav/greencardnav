@@ -1,0 +1,1916 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Immigration News Digest — 2027-01-01</title>
+<style>    :root {
+      --neutral-950: #0f141a;
+      --neutral-900: #161d26;
+      --neutral-850: #232b37;
+      --neutral-650: #424650;
+      --neutral-600: #656871;
+      --neutral-500: #8c8c94;
+      --neutral-350: #c6c6cd;
+      --neutral-250: #ebebf0;
+      --neutral-150: #f6f6f9;
+      --neutral-100: #f2f3f3;
+      --white: #ffffff;
+      --primary-600: #006ce0;
+      --primary-700: #003c75;
+      --primary-50: #f0fbff;
+      --success-600: #00802f;
+      --success-50: #effff1;
+      --warning-900: #855900;
+      --warning-50: #fffef0;
+      --warning-border: #f7db8a;
+      --error-600: #db0000;
+      --error-50: #fff5f5;
+      --border: #e9ebed;
+      --shadow-sm: 0 0 1px 1px #e9ebed, 0 1px 8px 2px rgba(0,7,22,0.06);
+      --shadow-md: 0 0 1px 1px #e9ebed, 0 6px 24px 2px rgba(0,7,22,0.10);
+      --radius-sm: 8px;
+      --radius-md: 16px;
+      --radius-badge: 4px;
+      --radius-button: 20px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont,
+                   "Helvetica Neue", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--neutral-100);
+      color: var(--neutral-950);
+      margin: 0; padding: 0;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+    .container { max-width: 820px; margin: 0 auto; padding: 24px 20px 60px; }
+    header.hero {
+      background:
+        radial-gradient(120% 140% at 88% -10%, rgba(0,108,224,0.22) 0%, rgba(0,108,224,0) 55%),
+        linear-gradient(160deg, #16202b 0%, var(--neutral-950) 62%);
+      color: var(--neutral-250);
+      padding: 40px 34px 36px;
+      border-radius: var(--radius-md);
+      margin-bottom: 24px;
+      box-shadow: var(--shadow-sm);
+      position: relative;
+      overflow: hidden;
+    }
+    header.hero h1 {
+      margin: 0 0 10px; font-size: 30px; font-weight: 700;
+      letter-spacing: -0.4px; color: #ffffff; line-height: 1.18;
+    }
+    header.hero .subtitle {
+      color: #d9dde3; font-size: 15px; margin: 0; font-weight: 400;
+      line-height: 1.55;
+    }
+    .disclaimer {
+      font-style: italic; color: var(--neutral-600); font-size: 13px;
+      margin-bottom: 18px; padding: 0 4px;
+    }
+    .counts {
+      display: flex; gap: 16px; flex-wrap: wrap; margin-bottom: 20px;
+    }
+    .count-badge {
+      background: var(--white); border: 1px solid var(--border);
+      border-radius: var(--radius-badge); padding: 8px 14px;
+      font-size: 13px; box-shadow: var(--shadow-sm);
+    }
+    .count-badge strong { font-size: 18px; display: block; color: var(--primary-600); }
+    .callout-warning {
+      background: var(--warning-50);
+      border: 1px solid var(--warning-border);
+      border-left: 4px solid var(--warning-900);
+      border-radius: var(--radius-md);
+      padding: 18px 20px;
+      margin-bottom: 20px;
+    }
+    .callout-warning h2 {
+      margin: 0 0 10px; font-size: 16px; font-weight: 700;
+      color: var(--warning-900);
+    }
+    .callout-warning p { margin: 0 0 10px; font-size: 13px; color: #5d4503; }
+    .callout-warning ul { margin: 0; padding-left: 18px; }
+    .callout-warning li { margin-bottom: 8px; font-size: 14px; }
+    .callout-warning a { color: var(--warning-900); text-decoration: underline; }
+    .card {
+      background: var(--white); border: 1px solid var(--border);
+      border-radius: var(--radius-md); padding: 20px 22px;
+      margin-bottom: 16px; box-shadow: var(--shadow-sm);
+    }
+    .card h2 {
+      margin: 0 0 14px; font-size: 18px; font-weight: 700;
+      color: var(--neutral-950); border-bottom: 1px solid var(--border);
+      padding-bottom: 10px;
+    }
+    .item { margin-bottom: 18px; padding-bottom: 16px; border-bottom: 1px solid var(--neutral-100); }
+    .item:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+    .item-header { display: flex; align-items: baseline; gap: 6px; }
+    .item-num { flex-shrink: 0; font-weight: 700; color: var(--primary-600); font-size: 14px; min-width: 22px; }
+    .item-headline { flex: 1; }
+    .item-headline a {
+      color: var(--primary-600); font-weight: 600; font-size: 15px;
+      text-decoration: none; line-height: 1.4;
+    }
+    .item-headline a:hover { text-decoration: underline; }
+    .item-headline a::after {
+      content: " \2197"; font-size: 11px; opacity: 0.6;
+    }
+    .item-meta { font-size: 12px; color: var(--neutral-650); margin: 4px 0 0 28px; }
+    .item-why {
+      font-size: 13px; margin: 8px 0 0 28px; color: var(--neutral-850);
+      border-left: 3px solid var(--primary-600); padding-left: 10px;
+      font-style: italic; line-height: 1.45;
+    }
+    .item-summary { font-size: 14px; margin: 6px 0 0 28px; color: var(--neutral-950); }
+    .item-badges { margin: 8px 0 0 28px; display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+    .conf-badge {
+      display: inline-block; font-size: 11px; font-weight: 600;
+      border-radius: var(--radius-badge); padding: 2px 8px;
+    }
+    .conf-high { background: #dcfce7; color: #166534; }
+    .conf-medium { background: #fef3c7; color: #92400e; }
+    .conf-low { background: #f3f4f6; color: #6b7280; }
+    .affects-tag {
+      display: inline-block; font-size: 11px; font-weight: 600;
+      background: var(--warning-50); color: var(--warning-900);
+      border: 1px solid var(--warning-border);
+      border-radius: var(--radius-badge); padding: 2px 8px;
+    }
+    .community-badge {
+      display: inline-block; font-size: 11px; font-weight: 600;
+      background: var(--neutral-150); color: var(--neutral-650);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-badge); padding: 2px 8px;
+    }
+    .community-disclaimer {
+      font-size: 12px; color: var(--neutral-650); font-style: italic;
+      background: var(--neutral-150); border-left: 3px solid var(--neutral-350);
+      padding: 10px 12px; margin: 0 0 14px; border-radius: 4px; line-height: 1.5;
+    }
+    footer {
+      text-align: center; font-size: 12px; color: var(--neutral-600);
+      margin-top: 30px; padding-top: 16px;
+      border-top: 1px solid var(--border);
+    }
+    .empty-msg { font-size: 14px; color: var(--neutral-650); padding: 12px 0; }
+    .archive-toggle {
+      background: none; border: 1px solid var(--border); border-radius: var(--radius-badge);
+      padding: 8px 16px; font-size: 13px; color: var(--primary-600); cursor: pointer;
+      font-weight: 600; margin-bottom: 12px;
+    }
+    .archive-toggle:hover { background: var(--primary-50); }
+    .archive-list { display: none; }
+    .archive-list.open { display: block; }
+    .archive-item {
+      display: flex; align-items: baseline; gap: 10px;
+      padding: 8px 0; border-bottom: 1px solid var(--neutral-150);
+      font-size: 13px;
+    }
+    .archive-item:last-child { border-bottom: none; }
+    .archive-date { flex-shrink: 0; color: var(--neutral-600); font-size: 12px; min-width: 80px; }
+    .archive-link { flex: 1; }
+    .archive-link a { color: var(--neutral-850); text-decoration: none; }
+    .archive-link a:hover { color: var(--primary-600); text-decoration: underline; }
+    .archive-source { flex-shrink: 0; font-size: 11px; color: var(--neutral-500); }
+    @media (max-width: 600px) {
+      header.hero { padding: 28px 20px 24px; }
+      header.hero h1 { font-size: 24px; }
+      .card { padding: 16px; }
+      .container { padding: 16px 12px 40px; }
+    }
+</style>
+</head>
+<body>
+<div class="container">
+<header class="hero">
+<h1>Immigration News Digest</h1>
+<p class="subtitle">2027-01-01</p>
+</header>
+<p class="disclaimer">Personal-learning project. NOT legal advice. NOT official guidance. Scope: EB-1, EB-2, EB-3, and H-1B only.</p>
+<div class="counts">
+<div class="count-badge"><strong>166</strong>new items</div>
+<div class="count-badge"><strong>0</strong>deduped</div>
+<div class="count-badge"><strong>2</strong>affects facts</div>
+</div>
+<div class="callout-warning">
+<h2>AFFECTS FACTS — may require a rulebook refresh</h2>
+<p>These items suggest a fact in the rulebook may have changed. They trigger the monthly facts flow for review.</p>
+<ul>
+<li><a href="https://www.federalregister.gov/documents/2026/12/11/2026-25225/improving-wage-protections-for-the-temporary-and-permanent-employment-of-certain-foreign-nationals">Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals in the United States</a> — Federal Register — USCIS (DHS) Immigration Rules (2026-12-11)</li>
+<li><a href="https://www.federalregister.gov/documents/2026/11/17/2026-23370/modernizing-the-labor-market-test-and-improving-protections-for-us-workers-in-the-perm-immigrant">Modernizing the Labor Market Test and Improving Protections for U.S. Workers in the PERM Immigrant Visa Program</a> — Federal Register — USCIS (DHS) Immigration Rules (2026-11-17)</li>
+</ul>
+</div>
+<div class="card">
+<h2>H-1B</h2>
+<div class="item">
+<div class="item-header">
+<span class="item-num">1.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOXNiRFFqbTRNWWt0LVNMYnNGTmRXbUV1OUJRcEo5dXY1SzVvRzRKMEs1Z3VMSFYxWG1JQW1PUkpQb3o5OTBDU0VDa01mckdMWUxib0N3dEdUOHJpTy0wT2VtSXhITTlhQWRmRXY3TjJUUklYX2U0XzNRZFBoUVV2VlpYV1o3andBLWVDQnBVMXUwcWd3Mll0MVVDMkpmT0FzeE1RamhjSm5RMDVKSG00dnkzTXR0cjF5?oc=5">Watch States fight Trump's $100,000 H-1B visa fee as Kroger cuts US jobs - America Reports - FOX One</a></span>
+</div>
+<div class="item-meta">FOX One | 2026-12-30</div>
+<div class="item-summary">Watch States fight Trump's $100,000 H-1B visa fee as Kroger cuts US jobs - America Reports - FOX One (also reported by 6 other outlets)</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">2.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxOclpHaTI5d1M3TVBRbFlKdElPMzhWNXFCS3RlNDNOTGFHNEpBU0I4RDJ3aFhiUW9tZXRyMk1xdEZHZmtXS0NFVVJleVhWWmRxbW5EWlhhdlQ2U2VYWEVGWXoyczJ4WE5hMlhTU0ZJX05yWkhIWDBFa3A1RzJUQi1nTkxmZzBKb0RCaDB1c3JCU0hfQ0xLUHlkMkQ3ckdfSDFYQmZqYTlQQnRQYXFOYkxJOFRpSVlEZkhfNzMtMExR?oc=5">What Employers Need To Know About The $100K H-1B Visa Fee - Legal 500</a></span>
+</div>
+<div class="item-meta">Legal 500 | 2026-12-25</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">3.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRVhqZ2R3d3lTTndHLWFFejE5TzRaeWlhTHZ6Yzl6bjcwY1hEUzA2d1BXbVA5azNrLS04V0NJWUhMUndVaDkyem5LcDktUHZnUDFyLWZTSW9vczlWejlXS1Bsd3Jwdmhoa05yRE0wd3JCOGtQNmtlNGhBRmg2RXJxN2czVlM0eXBBZHZ1MmoyOTUwb2gtSmJzcVpvcWJmOHRYUm1tNi1RRXd5QTRUTmE3VkRVZ0tGUDJTUXMwNEdfaXluNG5kV082LU9iMDE0cFFFV0JMZkJCam1yQQ?oc=5">USCIS Provides Clarification On H-1B Visa Fees Under Presidential Proclamation - Legal 500</a></span>
+</div>
+<div class="item-meta">Legal 500 | 2026-12-22</div>
+<div class="item-summary">USCIS Provides Clarification On H-1B Visa Fees Under Presidential Proclamation - Legal 500 (also reported by 1 other outlet)</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">4.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMitgFBVV95cUxQalBNU2NaTTNZWTBxOTFaUTM1c0YtbG5ualhkdVpRZk9WdXRjZTIzRnBBQWNCa3laXzJFaUxaak9qb1dqQWVUVW15amV3bTdza01YbEFVTllvZ0xhdjl5ckVudVBwU3dBS2Vvd0Qtc2tpZlNjRkhSTWQtSWRfUWlXajlIZW5CWGhoSFE1b0ZldWNZLU11SVkzM3NnM2FfN19fWUE4bWNZQTd0THZFWE85N2FUMElFQdIBuwFBVV95cUxPeEF2V1VrdWJOQmFWWlFzRzJoX2lobDhVLTZMNEVITHJVNzZYb2ZwWFdOSlJqTVVhU21KRGt1b3lEVXVKZzM1NHlDSzlQVTJxRnRpNTR1QjBsN1dRWjFjTG84TGhkZUdzWFNpWmkzOU0tcjhpT092eC1fUWttYmZVQlJhWmhieHJBamJqLXR5RDZtN09HeGd1TFBpNTFiZjc2X1NqLXc5ZWY3aHRyVk1WVmRzclkwNmczY1pj?oc=5">22 US States To Challenge Trump Fee on H-1B Visas - Deccan Chronicle</a></span>
+</div>
+<div class="item-meta">Deccan Chronicle | 2026-12-31</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">5.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMizwFBVV95cUxQQ1VXMk85N3JlVEFvUi1MVzBTRnpKS2t5QVdwaThTQ1JDS3QwVWFHYjVFNVM1SFNKSHBYSXc2SVJJX09tVkNNUkVWQ0pSR0VCUVdDaFMzWjZScmtwZ2djMXNSX013VzFhUmZNLXluSEVNQ2l6ZWxRX3ZTUF9HV2NyY2MxM2theVpvcGtPbjMwTF8weExldWp3UW9oOElwOUxjTEVTZFhtR2FfTGNzaDRXeDBWNENpcm5xXzJTMVBHdC1uVFZLTUNrWUJRR1hjN3fSAdQBQVVfeXFMUE81Vy00T1Rab2pIRTFabkJueWRXTGZzRGhEeDJCcjlvNlktVzdIbWNVWjFka2x0eUxiRzJSQVBJSXFsN1M3V1JFaC1hbllmT2VoZ0dKUVgzRC10aTdLekFLWXZHRlBKUktiNEJIYVNPUWVhb1JIelZxMEI3Q3JhcnM3cVNTTWZ2RzZORFU1LUpRdHltM2pKV3BIVFFJNVpxRmhGNzdJTkdjd0JfRTBVMWF4TWlKSGNjZkJLUHBUeEtiQ2ZoTXJoMmk1V2QtaGZXLXc1MHE?oc=5">Rs 95-lakh H-1B visa fee plan: 55,000 places may go unused every year - Business Standard</a></span>
+</div>
+<div class="item-meta">Business Standard | 2026-12-15</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">6.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMi5gFBVV95cUxNRGZzZ2x0dXVJVkFRMGJCdm5oWVA0UlNHTU44RlhMRE1XMTluRXdyWGdad2hPVW9mdUpFUmpNVFA0OVdGbnBwTEhTcDNNWThYTGlpc245azlUSDVVeTRqM3d6Rm9mMmFkcWRTaXB2c3FTaGVtanpwYmk5eWFiV1p5RVU3UzhTdk5kLVozaFdmTWV2dDBRMmUxRzBaU0swN0cwU0NCTFN4S1dtWGc2TWduZGhlTkhUZHpJanNMUkw2OUNlRkp2a0xNdjlkLUFUR2FYazlXRHVCRHNBcklHNG50TWQybFZpUQ?oc=5">H1B Visa Guide: What Employers And Professionals Need To Know Before The FY 2028 Lottery - Legal 500</a></span>
+</div>
+<div class="item-meta">Legal 500 | 2026-12-30</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">7.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMi1wFBVV95cUxPd00xYXhFZjBKXzYtYUhvajRZMzdWdi11VnN6SFZYcENYZmY2bzRKRVpaenpWcEhkOENaY2FjRGhoR0RMTFlieWRaeW02WHRmblIzMTQtcmlTWnFKb3lDMjFnc2g5cHJvQTVHTVltbWREbWJPZmpFbTVDQmFlWlk3T3luVXdIUGdEYTdOWFVRdGVvVF9pS3A3bjNjRENCMkZpeUpqd0tFTVVKZmU3cXRDM3VneFYzcGdfVWN1UzBTUW1veHRQT0JPWlB3QzgzZHNBbmg3bkFJTQ?oc=5">Major H-1B Visa Changes: New Rules For H-1B Visa Lottery And $100K Fee Upheld - Legal 500</a></span>
+</div>
+<div class="item-meta">Legal 500 | 2026-12-19</div>
+<div class="item-summary">Major H-1B Visa Changes: New Rules For H-1B Visa Lottery And $100K Fee Upheld - Legal 500 (also reported by 2 other outlets)</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">8.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxQT3Z2RXpWdVA3UzFXdS1ZUlkySXBYa1hoNlF6WUlOazhPXzJqX3ZhWTVhU2VEcm44R0praGR4UXZHbENpbnloeUE3aHpZVWhKSFZldWVkZDZVemE4OVRQMmpDdm9sSDM4NmdWVUh4S2htcG1tc0lKbDhhcmdQTEtWV0NWMWRtZEdNampGYkJROC1DOHNoQmpiMDNCYUR3b1JRSnJ4QktGMnZvZw?oc=5">Important Updates To The H-1B Visa Program - Legal 500</a></span>
+</div>
+<div class="item-meta">Legal 500 | 2026-12-30</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">9.</span>
+<span class="item-headline"><a href="https://www.murthy.com/2026/12/23/reclaiming-h1b-time-spent-abroad/">Reclaiming H1B Time Spent Abroad</a></span>
+</div>
+<div class="item-meta">Murthy Law Firm — Immigration Bulletins | 2026-12-23</div>
+<div class="item-why">Reclaiming H1B Time Spent Abroad - Murthy Law Firm | U.S Immigration Law Murthy Law Firm About Us Law Firm Attorneys Consultations Hire Us Client Service Online Services Foundation Contact Us Reclaiming H1B Time Spent Abroad 23 Dec 2026 Posted at...</div>
+<div class="item-badges">
+<span class="conf-badge conf-medium">Tier 2 · Medium confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">10.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMiogJBVV95cUxQQU1CbmNQZ3lTUEdfYUtlakF1NlRqNVFLUnpGTm1tMmRIb2h5QV9kUE85RjdPaFZ1N3A0clhKYUczc0IwQmx0QmVLYlFYdERhc0F4dGpaQTZ6Y2VaYmZPRHFyQVlMQ2Nvc3UtVHhBamRCak1tRzFXMy1RLUpuV3gyTlkwSWwwQ2xNMkVZYTZZMGdoekxTT1RFZy1fb3diQUNDdHVXMVdsT1hmQVVRM3cxWmw5cVNHcktoeERLZ2lUQm9uZmNoMVNMM1QzNDhqVEQtTm9rYU0zeWxkZ2VjaDJpWFlwakVaNWl5SzdRam9BWFhyRXVkMzdVY0puNldETUlYWEFkRTBLNFpRajNJTlN5NjhLSldjem93azRZZkJlckh5Z9IBpwJBVV95cUxQVXJJQXZ0RGdPNWp0cWJMMmJpOFNQQnhXdFQtTDlOWHJyZ0NxNHFmT3NxdlhFbTRTdlFWS21SR1dReUZSdEVZMDVkQ3h2dXpLdzdaRXdmX2t5RlNkM1l0OWZsNkdZQ1RUWEVlNjNaT1E0dXo2YmhseFhGaS1qcGFBNmhnQVBmY2ZtZmNORzRjRVF5c1hLZW9lWC1mU2hGTUZEQXJyeTFxdC1QYlhIbHpQU2JCZVF1aHNZZDg4QS1zUGlDa1hUd1RPM3RaQjNMMFdWbThzbHFxeUhTbl9VY2VuTnRMVHZoT1NHaExOVWlpMUFEZVJDZi1kUW9ROHR5V2RUdUhTbHFxNEZCWXFERHdlTTVKZzVFQkU4UXZIRS01T0ZoLUNoWTln?oc=5">USCIS to change and update these rules for Green Card applicants, H-1B visa holders and more starting thi - The Times of India</a></span>
+</div>
+<div class="item-meta">The Times of India | 2027-01-01</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">11.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVTdRN1EtaGRjT2VQYXk1OG9HX05CTFAzamV1eXM4MDhocTBweG1oRlpMWDJBUnRWTjlMa0hXbnlxbklsQ3pwS3F4N29NLVV4VmRyV0l5LWUzVEZDRHdJU0ZDNlYxSlpEMGZ2eVdHSHZkY29DV2xHUVNmMjlRYzJoTUV6VVZjMTM5RV8tOHZqdms0eUJFdTdYaV8wME1tdk9fRjB2T1NpeGtIdGVsVk8zMnVBN0diYzJZcTYzcmxXd0xTQW1iSkVWM1FNajJET1VJRnfSAdcBQVVfeXFMTmdsaDBhUS1MYl95WWdnb1A5Z2lFZnJXNGpjTGpIaWVlTjdTZWw0NEQtNHFEakZObWdQYlRMbUhvTjEtaHhoWTlKUWh2NHcyU09VSkh5dDNESFdrNm1Ba3pwOGUzZlJHaGdNQ19QRml3WEFBQTV3eG1ySksyTGRlclpTNGhjSS1JYk1icDRKVXdNU2RLank2eEwzUDg5LVIxZ0dKSlpqWUFkTjJSRHJ5X2kyTU9HV25zN2oydVdYekVtaFR6SXRsdzZiS3JhaDN2MUdnZlVtRzQ?oc=5">Cognizant favoured Indian H-1B workers over White Americans: Ex-manager - Business Standard</a></span>
+</div>
+<div class="item-meta">Business Standard | 2026-12-31</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">12.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaHZiMy02WmRxcW1wSHU5ZUIwRlJnREFJYW96MDl1QmE5OF9yTFlueW1QQnNBU3pZLUhWTl9vLXowMTlhckFXTy11U1JiLTRTMk5sQ3J4dkdrQzVpbzVfWDJRMGdyekYtdGVwSzRDWEx3MVptcnRQMnY1VHMybTNnWmFOak5YZ3NEcTFiZzktQUxFZVhzVEhFVV9zcko5T1Z6eklaMDJTd1lOMDhBOGpacldIcVhVWTllaXZubEh1SXQtd9IByAFBVV95cUxORVRfZmc5akw5RnpManhTRm1USE01M3RUYngxTmhfRENKeEpYQ2JCd0J1dmRrR09JYWU4Xy1WWkVKMEdsMUd6NEJZSXd5Y25wUUE1UmpXd1JYV1pDYlA0a0dlY2xDbERKYTEwaWJ4aTU5TWJVUGtCSzRHZFdvcFZwOW1oTE1RRDlaa1UtVEo2ZWpHTjVOdm1Wbk5xRl9lQ000T2FtVlk1cXROYTRvWGowRkltU1dvVk42Ui1zNUxzbDZGMGZYVjZheQ?oc=5">H-1B visa holders to lose access to US tax credit refunds; green card holders exempt - The Financial Express</a></span>
+</div>
+<div class="item-meta">The Financial Express | 2026-12-31</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">13.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxQNmU0WnFxTFVqVXVEeUtjODYxekx0anhRWU9xZ1hjT0piOGh2ZGVNOTcxMVIxVWpGTEo0NWs0eHFlbWhNZjBWcm5odTJTaXQ3dDVDdUVfTXBBbUVURHFHWWNSOUZJMUc5Ni1YRldvemxrZjJWTy11ZUpVVHRWVFViN0trWDd5VFppblZDQk5UQ3EzTjRTSlg4UDRaQm1hd3doUUV3NWZ4WkJvejlaQ3ZV?oc=5">White Manager Claims Cognizant Technology Favors H-1B Holders - Bloomberg Law News</a></span>
+</div>
+<div class="item-meta">Bloomberg Law News | 2026-12-29</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">14.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxQVTBSbjFXZHUtRjlYNk5yYi16RjVuRG0zOUxmT09tYzJ3MFNzWTQ3ZmdJY3hrbnkxcTd6bGtsdWJfT1dwNDBleFNUNy1qSDZoOHN5ZDJvTExscm5OQkMzUUxOU1EtOFJKYUl6LWxfR1ktVnJPbk1NbHRKajVwd0dMYk1vbm5BVHRsczhzYXVpbU9SX1RIOFdneE41THNrVW9X?oc=5">From H-1B to Green Cards: How U.S. Immigration Could Change in 2027 - Newsweek</a></span>
+</div>
+<div class="item-meta">Newsweek | 2026-12-29</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">15.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxNUkl4OVZvV2QyUURFUHliOFVfNnRESXlFN2RjczhOV3dYUWRVOHVRaFNBVVVvR25ub05nQ0Z5T1VnbzVQYmhERjcwaWlVb2RiSDJLWG9CTTBXTmtycGZXWndGMTh3Y2dFejN3QjJyS2xzeHQyOXQzWmhqaEk3Z2oxcU9qbnVndVUzRHBOVEVqeE4taE1FektaLWpMYmFxMlpfRXI4VWN6Yml5V0tHaGo2VHl5Z29Mdzg?oc=5">Feds finalize increased pay rates for H-1B visa holders, other foreign workers - Higher Ed Dive</a></span>
+</div>
+<div class="item-meta">Higher Ed Dive | 2026-12-18</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">16.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMiggFBVV95cUxQLTZPTWZ2SmNYeGprdmxBTnQ4TE1aM0puS1MtclZOejVHbi05VzhscUZyaFlucVl3Q3J3QkpRdzNCcVR2WUJTTElkNGRnOUtDdFdkanQzakFIN1o3aklSLVdybXI0cmwyZGNyd3c5WnhuY3k5MG1WRXNEUDBlUjN6bThB?oc=5">List of US Companies With Most H-1B Visa Approvals in 2026 - Newsweek</a></span>
+</div>
+<div class="item-meta">Newsweek | 2026-12-26</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">17.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMizAJBVV95cUxQWkVibVpacnNDc25tWW9UZ1BPWkRRZGozbDN2dmU0U2Z5Rm5FbU54Q1ozaHczSWVjbE0tRnAtX1hzT2phNzZyZ1EwaTVEOVhlRHZxY1RkS2VLQ1hlZGdrUmk3aDVKRnE0TmNIMFRFQzQxYllMaW8zbHo4MlR3LWFTQk1zNlhGUzJpcEZ5UGNlV0g0RURJYXc1SWE0SzFnbHBXSUlDcE1FdnI0bzFNWUNLaXRxaXFMZ2FEX2FHVlhWR1ZXUDFJTzNXRU9Qb2gwZlpEWnRMcndJRnVodHpGY2dZY010SjNwUDhyYlVKMlpWU29mZlpWZ2dOWDJhRnhtVDlCX3AyamNyRnpwTE15TUtFRU5kNWdwT1l5VUhZa0hzcU85OTNKdmRvbml0TjVDR2NUaFhxckdfMVBDc2dTZDhWYm1JS3RDQTJNYTNaRQ?oc=5">Living in the US on an F-1 or H-1B visa? New USCIS address rule carries fines, possible jail time and deportation consequences for non-compliance - The Times of India</a></span>
+</div>
+<div class="item-meta">The Times of India | 2027-01-01</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">18.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeFc1MDI3ZlFfSE4wM2RQc2U5eU1EWEQ1THVCT2U2S1hGUHVEeVZnbUJaa2JfdTMxblBsVnF2MGs0YmwwT1J5Y2NQYkotMHdmejNtRlZxQUJZbE0xd193TlYtWUJIak10MU94UVdzbUhSYnhIaGE2a3Z2bWJmNGdzSmlRbkdYbTVyZFVfT2ZBb244X3BERFJOQkRDbDNJMExzWDJJSko4S1Y?oc=5">India news: US raises H-1B visa wage requirements, Indian professionals likely to be affected - DW.com</a></span>
+</div>
+<div class="item-meta">DW.com | 2026-12-11</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">19.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdkVIY2UtOHdVSTdwamNtQlV3aENsU2RvaTkyVUxfYmdtT3BaaVIwQTFNenRqa3FxZURvdm5Ta3o5ZDZ4eDdQbzVrTXlfNjdyM3NVT0tYclpLYnVncnFELUJFdmV4Z2p2a25KaHd6WGlIREtENm95ZTNVbXl3MmhnQXNoUWNUSTl4YnBGVjRRMkFsZG5kRm1xRHdzdURYNlJBUHV1MHZ0WWZLck9Gd1pIQWtSRXBCcUZDQV95ckhpY1ZMLWliVGVPbmgxdWNBSkxqMHln0gHYAUFVX3lxTE1NeUtUbloya29iQnU2a3FxZy02MWlzODBzMUdDNnd1RXZJNzk3MWg5blo5a1dfWkJyZkdRZ3FmZXI3cEFpS1hXN1R1ZURzUnFMcV9FMER6VG9yZnV3cndCWmpwMWxlbmIyMWxSUTdWT2hZQWNWN180V01MNk5XZ1JJbjJMMjBGNGpQOXBGT2sxT0xZQ3RONkJLV05UTFhZTzlzbVhVTWFObWp5M0hLbGpPVDU5b3dOQkZVSXFPdXd4ODJkNkhMZWY0Vm9iRzczcFFxbDhFOWlKdg?oc=5">H-1B visa: Freshers may lose out as US raises pay thresholds by up to 33% - Business Standard</a></span>
+</div>
+<div class="item-meta">Business Standard | 2026-12-15</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">20.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTWlKeGVtTjhtNEdvcVZXQTg1YnIwLWl1cUlacnc5cWVCUV8zV1Z3dkRWTGZFZllLYUZmdC1ibEJZcmFqVllQTnkwaFNGT2k5WjJMenc3MHlrZUNKNFFEYjFCUjhoWUVmdEJfTVhkaGI3TWxBQmxOVFBZWE1Kclh3M3daQ1pVQmtIeTlvRHBRSmI2TTRJalNnZFdFbU5lTVV2aEVXd0VXR1FVei1vRkdCQW9lckxKb2pFVjZrUHQzZThEYkZTdFJqZXZKeHhaVWxaNGtiVDhxRQ?oc=5">DOL Raises Prevailing Wage Levels for PERM, H-1B Visas, and Other Employment-Based Filings - Ogletree</a></span>
+</div>
+<div class="item-meta">Ogletree | 2026-12-11</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">21.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxQU011Q2RRSFpoc0VWOEt6Q0IzZDctYndCbThoMDNOZFQ0dERhQTgxalVkR1R1eFYtMGdnYnVOU3pURUJKdU9lY1RwWHB4MHE3eU90MkpFcE45TTRJWFQwR0phR01sNVhUUlBZVHJfay00T0VQU2hmRlh5MFRDdUE3X1BXZkhmVWV6SjFyUk9Hb2xfYVVISXlCVQ?oc=5">Newly Obtained Data Shows Employers Use the H-1B Program to Reduce Labor Costs - Center for Immigration Studies</a></span>
+</div>
+<div class="item-meta">Center for Immigration Studies | 2026-12-09</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">22.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWjFLbDE4Z2Z0SmNobmxSalR4bmFJYm9abEl0VXlDYl94b1BrN00zcUt1aXVxb0pNb0tydVZ4ay0wU0ZYLXpMeVZYN1hXbFZ1RHU2VW1wX0prRWNIOHk5UU1RUlJrclY5d2ROUXBKUEV2TmE1cGVDMTRDZ3pfOHBtZVBCSXFmZjZxZXI2cmpZaWJpQzVXN3M5bTZRamRYdVFOUXYzQXNXNmtKN1JITzg5RG8zWWt3Qmta?oc=5">H-1B in 2026: A year of sweeping changes and mounting uncertainty - The American Bazaar</a></span>
+</div>
+<div class="item-meta">The American Bazaar | 2026-12-28</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">23.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZWpuZy1CN0l6YlZ2V19NcXlTNzl1Sm5UN3pPSlNIbTlaLVJrb01IRzNIcVZ6d0dtandpRVJxNVVLN1oxcXBmWGh2RV9UQ2RuYlJmd3ZDZ0xlMEpDSnFuZi1mX2R1X3Iwa2hXempEODc0RGVEVHd0N1ZaLU52TktzWWhRQjBuNm95RUNIa0xsSmNLX2x3eWhsbGhDZTZEOVZacnBBVFd5bVlQdw?oc=5">Indian American leader calls for five-year H-1B freeze despite using visa himself - The American Bazaar</a></span>
+</div>
+<div class="item-meta">The American Bazaar | 2026-12-30</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">24.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxPUWVNanB5YkFLcTJjT3IyUmxHWFROdzA4MmxONUhwS2NVT0l1M01DckRiZC1wSmNZRTM3VzJlX3RDSnhKaFptVzk1NWViZ3JsbnZiYWpMdFdUZWFrb0xWdEZ0S0pISy1ZTzkxamE4MklvZXdWZW1YYWFiZWluVlg1OG5TVlE1alg3cjJac3pOR040Umx2dHZleXBzYlFxeUNLdC0zdnJ3?oc=5">Trump Admin Overhauls Green Card and H-1B Wage Rules: What Has Changed - Newsweek</a></span>
+</div>
+<div class="item-meta">Newsweek | 2026-12-11</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">25.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMiygFBVV95cUxOR0VIMUtOMU9qc3EycFptOTZIdERCTnZDbk9ZMGJYeWt2UUV5YWp0dHVyMW5ZQzhUZHQ2ZHBHYlZ6d0d1aVdwVUZzek5CWEExaTctbWhJRkFFYzQ5cUlscXE2R3EtZV9yZTBFUHdGdWhGRFJpZkV3bldRSTZIUzFQdml6Zm9kR3R4OXVTdEpJR1ZucDd6Wk9qWTQtTGNieVVSeEF5dmltcXRfbzNqeFNPbWlJa3lZcEVXbUJoM2xkeXRGVkVqdW9zWUVn?oc=5">H-1B Wage Levels Rise On February 9, 2027: What Employers Can Do Now - Legal 500</a></span>
+</div>
+<div class="item-meta">Legal 500 | 2026-12-30</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">26.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMi8gFBVV95cUxNd2JxV3IwaHRqcW43cVBoekQySTF5dWpxeHdaQ1lET05rbDBQcElmQTIzSzJ1RmxWdzhBYklFeHE5UUhSYm42NEt6dGxoRmhRaTlNQ3lCaTJtTno4QklkR1hBX2owNVV2NkxQcTBYLWpHdGc3dVBGVm5NbVpMUFVfMUhFQjZZdkpiT3FkVUh1blZhR2tfbk9QaDlreEFBMzJpU2dSaWV4ZjRXNDlySmNtVnZPWG54d0tvWmlsR25fNktOM2JaaXJwcDFUdlRhYnd2N2hPNXVmZGczbW9GN09Ua2s3UTROdGw2V05UYnc1MWlfQQ?oc=5">Overhaul Of H-1B Visa Program Expected In Response To &quot;Buy American And Hire American&quot; Order - Legal 500</a></span>
+</div>
+<div class="item-meta">Legal 500 | 2026-12-22</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">27.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMiXkFVX3lxTE5RakxRQ2UtaEc2bURvUjBOa2JWTnZieGZDWjFrTFVObG1qdlpjOFEyUkZQaC1OXzhCV0ZHbkozemRIZDhQUFBXUWxnVVBsWmlCSWxTb1QxbzY3amJGYUE?oc=5">H-1B Personal Loans – SoFi &amp; Upgrade Say Yes, but Keep the Term Short - Money Crashers</a></span>
+</div>
+<div class="item-meta">Money Crashers | 2027-01-01</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">28.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRlpMajFUM21odUM0bGh5dXJoRVJFSUxsSE9QcldET0szTlRtSEY0Ri1DR2NOSDByRUhIT0FfQlhjMFVvTHJCWU10bmlWRThqM0tjT2ZhUXdkVS1lMGlvV28xZm5Dd3hwVVl0cWJjMWJwM1FWQ21laWtJYnkwM2dDYVU5eEFScDVOU0R0Tzk2SGtHRjhSNDBxQlVDS3lHNFRJQkV3UzJlS0E5THJNakt4WW11Ykp0QnZ3X3Z4Rjd3WGEyTnFneWhjS2JCTGZWWHlRaUNEVDNVTDRYSHcta3fSAeMBQVVfeXFMTU94LTZNMlZxaV9OanlhbzNjaTFsS0JlbVlCcVluRm9TX2RseFdtQ25paUNJOEFtazJUV0pCM2tZR3pBcmFmNVVLVnJUaG4tQ2p3azZSWkNJWXpibXlXS3FjYjU5RXlsMkRtTjlfYnV2V29yTVJoQWRLQUlLMEs3dUFqVUktNVdCbWJEVnd6Rm1JaVVmalRfQ2pBOG5BSnFBaGtYM0NMZFhFc3pWckZsTnQxQWpjamViOGdDb2U5akdxNXVzT3hnUmVYSXFLUWdFSVQ3WDFMeDl1cC1zb2ZUdjhPNkE?oc=5">From tech giants to varsities, 54k US employers reliant on H-1B visa talent - The Times of India</a></span>
+</div>
+<div class="item-meta">The Times of India | 2026-12-13</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">29.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxONlJ0ejZfaHhaUmUwYjlJUWRsV3NXNzB3bE5ad1RWZXBwaG1FeUwydktfUy1QTTZ4bFdQUnZLZUFyQWVxSGlsSzBzeGJ0QWMzblNHbTl3NHBXdW5LRnFwRGVDSjhEbnZuMFVOVWVyQjRiMHA1cjY5X2c0cmVkTThlOWZuNG44anU3MmNnQzVVcVVXbU04bk4zMVRJRXRzMUZrVlFmRHdxUQ?oc=5">H-1B visa scandal: Indian American CEO admits to $5.6 million scheme involving 85 fraudulent applications - The American Bazaar</a></span>
+</div>
+<div class="item-meta">The American Bazaar | 2026-12-29</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">30.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxNajQ5dE9VUHRXdnk3SkVHRWtZb0dmMGtzNkdWaWc1ZmZNWDkyTE1PWkdMVGd0RTY0dG9WTW1oQk1DZTNKQmxuMk5PSks5eUJDbjI2XzlrVUExUjIySk5zZ041TmZVZVBfdWpubm1ISUExSUVodmM1WmhvQ0dzVV9NQ3ZFSDBSbUR5VnAtS01ldXR1a0U0MUhoUVVMaXZqNmZ1OE55czJKT3VPSXRFeDg2S2lqV05JWnVpeWfSAb8BQVVfeXFMUDBXbFJCV0pocFlKWWNwSXVldkdlN0hDSjFvOG1RTkVQSmRMZU5BRmZQMURKQUY4cm50TFhGWkdkbUFqQzdaUXNjdkFlQ2xIcUo5VG85X2w5MWRHLVY2ZEpyZThzZ0pqbVZ6anl6N2hVNGFKZU9qYXBxRWREY1l0M0l6NUQyZXlKelljTG1pUEh6cjRIanBJZzJ4ZG1PNVVGS1BpaWNRbnlQTGRlWTJYYWltTGxHZDdPNnNoSWNDU1k?oc=5">Watchdog report blows lid off H-1B visa system 'spin' exposing what critics have long warned: 'Kabuki theatre' - Fox News</a></span>
+</div>
+<div class="item-meta">Fox News | 2026-12-14</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">31.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxNSnpBRnhSR19JTXFMZjhIMGt3TmRrTHZBcEhDclRsT0UteVFwMm42T2ZGMzVHZm5jUzRmaENKSnRRcVM0eHhtbFItT3dZTm5ZNWxjcnJ2THVyNmFCNzd6OVNSeVhpSWVrQjA0MERrRUIwYldQVERGcEhmU1FtaE1nb0xyTFF6S2ZoRk1DdDZjLXhMNmtxSWhRVEVZQlVET3ZH?oc=5">USCIS Reaches FY 2026 H-1B Visa Cap - Legal 500</a></span>
+</div>
+<div class="item-meta">Legal 500 | 2026-12-22</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">32.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMi7AFBVV95cUxOb3dOUDktYlc4NC01LTdZSzN5ZEtLSjBlTXI4Q3NuOXVVeTN5eXQ2bTRnSy1RVHAzb2xqaXk5NFkteWFYZmpoMVJLRHRTdVpnMmJ5Vm1VZUpZQzVGQVpFbXVjTm9JRTEyMmhLeUJiNEVFbklwZVhyeG5XaDI2Rk5iV29HTkJIYnZRUC0teEdtMWpqQnA0OFJKZWxfYkdWUlJjcklQUzYwM3d2UGJQcUpUN2t3dUJDS2tUVW1lMlVwbTNxTXI5UVhGZHBJbHhKZmR1STEybkJ6RWVBQlhWS3VVUUNRSlR6RXF0ZXhhNdIB8gFBVV95cUxNamhTSlc0UzVlSTlNMWR0RVRuQjFoR2lxRF90RnNBUUk3cHMyd201Y2V5NHJjYUgza05NcmFvQWdFYm1QTEp2bDFTX3Y4d3BzOFpzS1gxekgyQUpsV2xGWHZfY1RnbWstS0l1ckZ3bkRYZVRTNjh6cXM3bnMxSUFXdjdrVnBsMDlOc0Z3c0ZCOG9naHhUdUF6MHRoMzdjS3IyOUg2c2tBLUZOTTktMlBLZ2p6X3NfcWZmMk01YlNyN3Y0WGpsdklRZm1RaDBVelhkbHlxZTBCM21xWUdJdU5nbWNUVmJwaXF2SzRIOFppTDc2QQ?oc=5">H-1B denials rise in the US: Why Indian workers could face tougher extensions and job switches - The Economic Times</a></span>
+</div>
+<div class="item-meta">The Economic Times | 2026-12-31</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">33.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMihgFBVV95cUxQNGtQeXhZM2E5NThLQXlaUHp6cjZPZUJpZTJVLVVzQzRnTGVxVHVYaU9vM01pcTJwME5IdzRLTzdBZ0k2T1pTRG5jR0RWejB6Nm9JV0tQTnBJYWpVSGZGQVVYNVQzblVOeHZxUlZ0aHM5aDFkQ24zelZIdXROc0I3dkptREhYUQ?oc=5">What a California visa fraud case tells us about policing the H-1B system - PRESS Insider</a></span>
+</div>
+<div class="item-meta">PRESS Insider | 2026-12-29</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">34.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxQNXp5YVFVeG5lUDlJYUFyWjFCdlhGc2tmb0RFZXNYZGc2ajhTRkotMUQtaTgxLTBvVFB5c1ViZVhPdFNRUGx1MnE5SWViRFBSWXBJODRYVmc5QTdvY095UW9ERWViRmhOV1U4SUc2T0ROZTZOUFk0T3JDeTNJRTc1a3RnVl85Q2phMXlkUDRmUjNqVC1aUFFN0gGfAUFVX3lxTE55VHhyMTFYSDRXTEE0QTd2d0ZnSlBDSW9WdDFrd05YdGFFdnAxMVhQaFNEYnFjTl9UWjdudlNRRDljZk5YcWQ2N2o2ck83MkVnaEw3d0J2X1M5NmZleVU3VjBYRjVtS2xseUczaUZibmQzSmFMWE1TZXVDc1otaG1KdVA3b3pHbnM3VWIxSDhjaFRDWUZPQXJ5bGtMR2Nubw?oc=5">Indian-Origin CEO Pleads Guilty To H-1B Visa Fraud In US - NDTV</a></span>
+</div>
+<div class="item-meta">NDTV | 2026-12-28</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">35.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMinAFBVV95cUxQM2tvenU1d19TVko2Nml2SW85SFhPRldBSXhVR1FiYUR6WHFvSVNIY2U5Ny15aFZ0dUhQNjd0SEtFQTFROGREcTBCQWNpeTkyOGp4YVZRc2doYUZtaVZaV25OSkhNVVFMTDBtOGNzaHVCVXZYZS1xT2Y3X0xDVWVmazBmVkIyYVBxQV9xMUFhcm5VUWFMUzZ0OUItX1o?oc=5">H-1B Alternative Pitched In Frisco Faces $137,500 Hike Friday - Dallas Express</a></span>
+</div>
+<div class="item-meta">Dallas Express | 2026-12-28</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">36.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMikwFBVV95cUxNX3A2ZmtweXV6TlNCNGRGTHFDNFMxaFVxdkVJR1ZNMWRqUWIzdkswaE5Jc09WYXlSTXZiR19SblhuQTA4QkRzeXg4R0JVZ0hzWW80eWo2dHV5dF9pTWFmcWphM2d3WUY3RXc3Z1lOeTRVWXUxOElFRFBLZVhXSm9fVG9vZXB1cEJOZlYwZXJRc1dxZFk?oc=5">Joint Employer Rule and H-1B Consulting: Where Client Liability Lands - immigration-analytics.com</a></span>
+</div>
+<div class="item-meta">immigration-analytics.com | 2026-12-28</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">37.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMivwFBVV95cUxNQ19PQWdJdmFzZklfemRoOWV3c283d29GWWRkZHlGLUR0MUZPd3ZoUWJEY0ZTQXM1X1d5Q3NKVklwOE9KMzN3QnhBZm8zV1UzVTVHeFVHWE1ZM04taHJQRU5PZFhvZXNoaFJPUEdGbFduOHhTWi1ZNm9rS0tESWx5Y3JFWDJCM3VMUVBkQ210N0ptZzdUXy1nMl96WHJfanRoSzVNYlUxenZobGFCOG9WUUJiWk81QUtVTFRWNmQxZw?oc=5">April 1 Deadline For Filing H-1B Visa Petitions Approaches - Legal 500</a></span>
+</div>
+<div class="item-meta">Legal 500 | 2026-12-22</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">38.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMilgJBVV95cUxQeGRYbEFCUWMxUGV4aC1kbDZQZEtVODUydWlrNHdzYlp0eWk3TDBFS0ZPSkY1b01oVldORHZBcnRZeVdmcjZfZTFNaFZtcGotRzFzUm5wWElwOFJOOERQNklyTVFLbnRrMUJJdUVJcmJ4ZTBNLWRRVnY1T1h6M2tONThBWVphZk9BblVBOHlSUU1PMmVYOWFNVWpiM2FUMkg5WFotZDRXNUtkd0oyTGJMWGJMRTdrOWFOTVlqN3gtRF9jUHFSSTlQeXVTaGIwS2lOdkFwMXl6REprTXBfemRRckttQ0x5eWlDdWIyTkRBT09vRVExSkJDQnAzdGk1TVozVUwxRVBtTFhMa1lCZ3MwS3F6MzdvUdIBmwJBVV95cUxQdExFWDVzT3RYSkJGd3lCcGpEVGRjRksyQUc4VTZTb1V6c3c4OW1yOWtCaWE5YkFGYy1wVHNBaTctZ04xOHJMZmdzbkd4WS1nUGMxYUp1RzcxT2ZhMUJrZTEyN1Z3OUNqTTZoSEl6dkxmaGVDbThPQlNCSzdDcUdOenZkZ0ROYXpIMEpfaHpVekJDQ0RiUEhGNXV3bXVPU0hHc0ZGRVhlOEQxdUlBMVEwUnMzS3V5VGNnb0k4RmhTYUV5THE5WUVrVEZaXzN2WGZoN3FlV0NZQl9pNG9jZWJqdW10emJNLUJiUmtCbGJwNVBmTmgyU2loS085bVd1RFM1UnZoZEJULUh1Q1dQTHhxLVZDcW43VHFyR1dv?oc=5">TCS and Infosys see sharpest drop in H-1B visa registrations amid US curbs: 2026 vs 2027 numbers compared - The Times of India</a></span>
+</div>
+<div class="item-meta">The Times of India | 2026-12-28</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">39.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYUVMdUN6cGwtZGRSZXZvWjNQSEhCMF9uUXg0X3V0TFVUQ0p4YnVHZGpueHl1NlJ5UkZlRlVMdi0xZmZoX0VCZjAxUUlKdTV4NWxYSHg3R1g5bTNPYjNZc2VLeDI3R1dLQXhmZVZSZFI4eFdzVGYzOU5BdDAyMEpUSFVPQ3J3NWVVRFdIRWRMeGJDRV9Cd1FJZ1VEakpzYTJvaGp4NzdMdUF0d9IBrwFBVV95cUxQRnRKdjdLOG5rQmtyT3BGN2tfRGdwMl9YRzFERFNjZHl2VWZkQnJXY3ZBRzU3ZHNjZmJqd2NUMHgxNjgxZFE3MFF1dmkwU3hWLU5LSXhGak8tVlBGM3dlcXFYMEk4UDJJM2FpMWJOeXo3bkdLUzdDSXdyQ1o3RWdza2JtUDlPR0Fla1Y2dGZ1dmZrLUhMa3FvZGcyeW9JUU1IMmdmZk1CNm5yWkVKUWE4?oc=5">Trump administration overhauls H-1B visa wage rules to protect US workers - Fox Business</a></span>
+</div>
+<div class="item-meta">Fox Business | 2026-12-10</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">40.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxNTXpFS0Qwbmh1Rk5saEIxUC1ud29LU2xKaTFGS3FldVZ2VEEtSVNnTXc0aURkeW9fYW9OUjNHU3dJOEJObHFKM3NWSVdITGNhaC16WnBkckFnZy1KTmdqa3ROajNkWEVFU3pwZFZfQzFYRVdGR0JmVUhsTGQ5cFpqbGNQd3RyMUdyVjBrRmhTdkpJWFIxS2VUOUV4alV6VDA?oc=5">Amazon, Google, Infosys lead H-1B Visa approvals in FY26: Report - YourStory.com</a></span>
+</div>
+<div class="item-meta">YourStory.com | 2026-12-28</div>
+<div class="item-summary">Amazon, Google, Infosys lead H-1B Visa approvals in FY26: Report - YourStory.com (also reported by 1 other outlet)</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">41.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMinAFBVV95cUxNLUNCNm5lTWNGWE90akhEWmhkbmpITzAzdnJqVi1Nb0MwSEM3M2FIWEo1aGM4dDh0bWZYY054UndMazFwU1lYcjBITllZdHpHV0p6QlhNUFZBay1NbnBuQkVqTjdObFVRMlBzUXN2MkZwNF8yR0FwZVpDME1oOVRaeDZQS1Z0TVAzR2NjV2NGeUsyMFJpcWk4Y0FwWkE?oc=5">Update on H-1B Visa Availability - Legal 500</a></span>
+</div>
+<div class="item-meta">Legal 500 | 2026-12-17</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">42.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMi9AFBVV95cUxQcVhFMVdlZE1hQ3dDeXlHZGY0RzVZQmFaMU5janlLRS1pNEx1ZnY3ckN2Vzk1US01UGxONExKNmx2TFlxT3NISXo3Rm1aYnJHUGpQVENFWU5jMEp3dklNUGRNRmtLaDZZVGE5bFJJSDVneUdpb0Z4MF92WWNzQ0xNZGY1ZjBpWHdBSXREZXhjQ0tLWVgwd2o5d1hrdHg3Q2JzSkV2VEQ0aTh0RHk5dEJOTXZHV1k5dmxqLXk1WTRIcnZHcnNpa2ZOLUN6cXphOGVNV0xRQ2hSellKRzdXU29jalFZSW44bjRLOEZUTzMtLUE0YUlQ0gH6AUFVX3lxTFBUSUl0c1RSNWlnV3lxaU5wUVgwekhGVGd5UVNQWWx3WTZEYlYtMVpiVGNJQnBMZ3hZMXY0bF9scG4tUGY2NFA3QUduWXdtTWFwQ3hoM0d6QVpwM2lNUmNuQzhabHVMaV9oOUcwQ0ZzSVVic2ttQ2pVYkpfYWFabE9rV3poaGJQcmpsckFtOEpQNlhlcEZ1Rlg4azh5d1puWklRR2dwWER0WHZjblZNa0RFSEhPNENXUXRtckpyMUtjMXRXb2FrX2FxaGVySE1YbEdDeklKTi1HVF9DeVNSNUplV2VHSkt4NHhkVEluM0poRDQyZkpTQnlNUmc?oc=5">NRIs take note: Why H-1B visa holders are losing US tax credit refunds while Green Card holders are spared - Business Today</a></span>
+</div>
+<div class="item-meta">Business Today | 2027-01-01</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">43.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeUJ0NThydkFveE1uU1h0d1RESDFpOWJFaF82TkhlSGc4UWlmSHhfLUtRV2I2cEg0Ylp0S29lZXhPYVZrcWZXbGdUSW1faWttVFB5UkRtNjZEWkRGZUJtOHQ4aW9kaEtJMFpZYUo4aTVpOUc0a1BNQ2x1cmFZUVJjU3F4NkQ3bXlLTHAwc0tjZTJvVkpPVmYzazZScWF4V2Yxb0RiQVNCX3RLV25lSUdhTjFBTjcxU0lIOWxMbUZQTU9fcVZEd0FsdA?oc=5">Employers Must Plan Ahead To Mitigate H-1B Visa Processing Delays - Legal 500</a></span>
+</div>
+<div class="item-meta">Legal 500 | 2026-12-18</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">44.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxONERLZUpkUkl4QmE0dU5uREl4SEpCMmRtMkhHMFFkZ2lJaldYWTlTd21TOTJJSVZabTk1cGg0U3FROGN0ZGdSNkhscGxmVXVJbHdZLW1qZ0h3b2tTR2pmYTA0b1l6d21IUVhMOUxMci1PZ1dpdVNJZlhZSkxiRWowVkRGLTNyM3BhMXhNUTQxajBQTjVrQXN1VU9KSzR0eDRYaGVrcEdadm1rMUlJSHd4cHl3?oc=5">H-1B Visa Fraud: Silicon Valley CEO Namrata Patnaik Pleads Guilty, Faces Prison Time - Around Prague</a></span>
+</div>
+<div class="item-meta">Around Prague | 2026-12-29</div>
+<div class="item-summary">H-1B Visa Fraud: Silicon Valley CEO Namrata Patnaik Pleads Guilty, Faces Prison Time - Around Prague (also reported by 1 other outlet)</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">45.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxOR0JSTVdZWnllc1JHc2lPU0VvaUNHaXQwZ2IwRDh0MEJxUGM2WGl6b2lWRmZIR1Bjc2dsdWUzcDBWOHl6OFp6eUlHV1BpUGEwZ3Fpams0cHlwb0FsVlZwS2kxdWRHZjVEWGVoeTBsRXdSQ3RJeFdldnFvMTdybndIQmZObkJKLXM2VXNNZThJWm9WU2JUWWdnaUY1Z25GUGVpQ1FpOWVkcER2VXU4RktSVVdKajA?oc=5">US Firms Face Higher Costs as New Rules Hike H-1B Workers’ Wages - Bloomberg.com</a></span>
+</div>
+<div class="item-meta">Bloomberg.com | 2026-12-10</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">46.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMiowFBVV95cUxOSi1kQjVoSTFoUGFOZXVTNExNYnBiVFZlTVdxT3lxclhCaEVjQVktQXp3S2ozRVJQOVhCMmdmNnFJUWxxZlM4MW1uc0Y3bk9TT3hzeVlQUTBFRGRrWTJXR0s0ek9TQnlVdjdpR0NXb3BUZEFqNHRqdVVVcGNfelVqOXMxUmgtZVZka2dZZ01acElXOHJpVDQ1dllnUHNmbjBpSG04?oc=5">2027 H-1B, Green Card and U.S. Visa Rules - New India Abroad</a></span>
+</div>
+<div class="item-meta">New India Abroad | 2026-12-29</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">47.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxNVThSbmR4cGF0aXRmVlNwMFM5ZTNXNEQ0UGdSSlpWWW83Ri1jRDJnNEhqWDZOeG91Y2lBOE40eGhmWGR2aHVwdFNhSXotZjExd3RFZnlRMU1ka3NMWUNkNFFpX1Z0X0hqU0hXX056d1RrY1VXQkxwNVNkZ3lxV0FmejRSczBMYnozcmM1ZQ?oc=5">Companies Face H-1B Visa Bans Under Tough New Bill - Newsweek</a></span>
+</div>
+<div class="item-meta">Newsweek | 2026-12-08</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">48.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMixwFBVV95cUxNdC1hMVdXcEJkQjk2d0lpWDdGSzF1UU9OVFl0WXBWWmYtWGVGRklkamVLYmxlYVFlQ2tZbDlRYUljVFpHWGM2QWk5MUE2UjlDT0d5Nno0TWRNNUhhMGF6dGh0MTNTRzdlTmFGenJjY0RfOC1WZjVxNF9DbnQ4ZExmVTQ2ZEI1U0VHUUR5ZFRuaWZtVWZaOFY4NmtqTVlKWkxCME9Vcl9FTUdIb3QxWTFscFBlN0VUNTd3VEg1djdfOHo5Y1k0OVBB0gHOAUFVX3lxTE5SUzY3al9uLV8zUGY0WU9LTy1td3lWYmNWTnpuTW1UalpfdzY3TFkzc3A2c0wzd01sVUxOTVZlM3NYS3R2NE9oM3k3VjRmQXF3bm9FNXVXQkE2dFZTZzhQU09LZUU2cVVSbTNvWFVodG1aWGFnNHVJRjdYRkY0Z0d2am9zY0VWWXlHRVdobDRXN29rSEZwek5CcTdDcWNRVm1KMkdVSldzVlZYTWVMOUlReTlDdGVqWmluVUdkWFI4WlBEOXlXaWs0WjJpWGln?oc=5">U.S. launches audit of H-1B visa, PERM programmes to weed out fraud - The Hindu</a></span>
+</div>
+<div class="item-meta">The Hindu | 2026-12-06</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">49.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMi7wFBVV95cUxNSUFaaHE4V1JWVFlUZE1ncnY3a2ZnWWxfalRnc095VjhTSTdfbUpuTVd5aVhGbkZrNVl3TlYtdVdBUW55RFU1djh3X01BRkJpUktiLUFpTkJ0RFc5Q0lvS052SWVOVWJ4ZkxKMjhZOFZqYV9leEd6T0tOdTZhcTVSbjRPbTRQUTBwQ3h2a1JVYVIxOWxIdjUxdWhVSWVxZ2pNRC04UnZuUGVsUnlsM19RRG5SZGNwTlRLcDhNU0RuSjhPRHRnOXpWNzJiN2UxMEc2eDQzdHFOTmh0TTBpUEIxdmhfSjhYYVBaMHQ0N3hvY9IB9AFBVV95cUxONGJBZk1IT3VMcXJiUEVtbEVhUE91NG9aWk0zZW52aUViYlRGRFBTLVRHdTB6Z2I4cm1vNEpoSnVrQmkxVWRLWTVpREc3Q2MwVjg3Q09oVEVFaGtaM1ZyX0NUSS1WUFFTYi12VlJXOFhLMnd6dTg5STU5Ri1BNzd0UHJITXQ1VUtTS2t3SkZIdDA0WVBIZmV0eW51VjZQV3hkQzM2Q0Z1dFctSTh2cjQyTWlhbGVUem9vS2NCZER1YjZpMkpBUVdWY1hVZ1p6eHBQR2FBSnQyTk51ZXVkRnFPak1IYV85MjQ5ZEF2eFQ2X3NocHRY?oc=5">'Enough Indians': Indian-American Leader Seeks H-1B Freeze Despite Using Same Visa|Firstpost America - Firstpost</a></span>
+</div>
+<div class="item-meta">Firstpost | 2026-12-29</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">50.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE1sWDNxenBSd1BtMk9tRGRTRkFQSWdRb0lOOFN1VDB6d2FsRms5bVJxQlRhc0hRQ0IzaXpfU25kMTNod1BEdnAwc3lsWDV0Sk9UMEZfUUNkTUJudVl2aGdfQg?oc=5">H-1B visa — Trump Administration Launches Major Crackdown on H-1B Visas and PERM Green Cards - The Korea Daily</a></span>
+</div>
+<div class="item-meta">The Korea Daily | 2026-12-07</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">51.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMiY0FVX3lxTE05NnBOVVdRdTBPRy1mT3RKNmNJNlVVTDZSOXJwTHVDXzB5WkRva1JwUVVEbkg1YkNOSWxmTG1qTzNZLXJUWUgzS0N4bGNURnl1YmpKOHFnWDFGeHZMZzZfS0VRMA?oc=5">H-1B Visa-Supported Cardiology Positions in the United States: - JACC Journals</a></span>
+</div>
+<div class="item-meta">JACC Journals | 2026-12-05</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">52.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMihwFBVV95cUxNM3lQYnZiVmkwdnZhaG5MMTRnS2E3aWo1dEViYzU4VUFJdGVpTVB1Um5GNGU0aVZlejFPNEU0RUZiVFBZazMtT1p1M2puLUJMUmhtdF9kdzFzTkxCb1IzazJpdXF2SXlrQktBTGl3YTlTODFqTS1RVXNiaUJEZDROMVJQSEU5M0k?oc=5">AI Coding Tools Cut Junior Hiring, Narrowing the F-1 to H-1B Path - immigration-analytics.com</a></span>
+</div>
+<div class="item-meta">immigration-analytics.com | 2026-12-30</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">53.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbHBiazZmd3Zoa1ZJekVHRHhkcm11dW9ldExpdDdhYXRENzUwdkh2dVJlaVRzMWJIYVpfSTlmblpwNHFheWN6bDRaM3FUcDRLcmZzYnpOWHNKZkxXWW82WFVFUndXUEttVUNySmZ4bWdqcTB1bDd2VnAxazZsZng4UmJnbjNxOVhLUmNWUW5CZEZ1QjRYbHZSR0ZFb3hyQnpqWHR2S2ZGWGN1UU9ZVUFsVC1UY3cyTGcy0gHAAUFVX3lxTFBESkJLX0I2cFEtaHNRTnZRUUcwd2xRYUFxX05CSV9GVUlIanF4X1VHR0hJR1V4QTg5T3UwS3NESG1JNmRFdVZFWjk1Y0NOSGFGTk5hdUk3VEVxMk5MVWdJc0pGNzZSdVdfcEdabkRNTkQwVEJhc0wxNTBNaFZXaThaZ2JfcVhYbFlqZ1JDWjRRd2FWWUZTbGJ0Z1JYRUpnVFVvRUtVbDlqalhJcmxQd1FXM3JkYjB5Ql91RmtMNTJmTw?oc=5">US Launches H-1B Visa Audit To Investigate If American Workers Are Sidelined - NDTV</a></span>
+</div>
+<div class="item-meta">NDTV | 2026-12-05</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">54.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxNdkZkZXd3UE82bHhMWXE4Y2RyeURDcHY3RFBOYkZ4bGQ4ckVSNTA2TjN6NWE5RXVNYmV0Ql9KX1lsRU1MajBXMUJ6V3JCeDZic0E4UDhqMnpyXzVpUjdpUmlBUHFOaUZPVGhNV0RTcGlkRGpNbnd2LThXVGs3SnY3RDUwdXMwdzdXWmtIbWxqeEstNk1PaW1UMEg4dUphQzFXUk1FQ2NzTWhlUXpGd3J0cA?oc=5">USCIS Completes H-1B Visa Cap Selection Process - Legal 500</a></span>
+</div>
+<div class="item-meta">Legal 500 | 2026-12-18</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">55.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMilgFBVV95cUxNeE1kRmg1YmE1WUtGclNYbW5tdEZGa3RvUVBkYkpzZnJlT2owcU1RR1BuN25sdTJIUGxuMDE5V2RnbjZ5dVZaTk8wMmU0bjlyOXpoYjRzZEpGQ1p6c1FXbEdHVzdPdjgtUUNWaXYwTFFUOExydVotSVZIU05McHRjbU5JclJZazRNWDJvV3ZiZXplWDJUbWc?oc=5">H-1B Visa Cap Opens April 1 - Legal 500</a></span>
+</div>
+<div class="item-meta">Legal 500 | 2026-12-17</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">56.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMinAFBVV95cUxPSEpBaWltTXJkZDJQVTh2ckVVRkI4cnJCTUV6UDRXWXNJZG5nckdoWGJfeUdycGZyNTVhOEx6elJMNmJINVlYUlg0elBLZHdjdWNpelNubW1tRkhrV3NFN1hMVWxpWWNRNk9lNDBQUFFtM2tGWWtWa3JBQjNFdjNwQlpOREhmaWtrQWprdDRfTjM0bzA0UjZVelFtSGo?oc=5">H-1B Visa Crackdown: Labor Department Launches ‘Aggressive’ Audit - Newsweek</a></span>
+</div>
+<div class="item-meta">Newsweek | 2026-12-05</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">57.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMipAJBVV95cUxNRVZlckFPZ2RuMkpYVWt2WjVqR2JMUDQtUjhQZXdxRnppMHpzQmptTkdWbEJ5VXRkbTNEbm9sSy15WnlzdlduakNSTFlYRDNzOUlFTkcybTVSY2dKRVozeW1YR2pBNnJ4eE42WUxlQzVvcDJhS1VWTjlTYW5WV0FjVTlmcVVDZTVtdVJCaThiYVE0THBYV01wVk9Ha2RNdWMwUW1iSERuOW1obkVlOXQyb1ZsZEx1OU1lRFhieGtsS0NnbkZ3bVQ4eGM5N1owY29JTlUwa09NTkxCWFlrTTVqblRldDlLS05KM0JwUFdVY2NkRnhRWWFQaDFpeTRBeWZfdFFVNVdqVERvWHR3bm9Tb281VGxNNHdTbmJ5bVNkTlQ3aFRD0gGqAkFVX3lxTFBwdHNDcDhMZ3BLdFpELXVVNENnWno0NFRMX3VVeVNsdUVldlliY3F0SVpBR0k2bnkzbkZ5TnBUU3FfZHRCQ3JIN1IyWVZsbW9nc1U3SXZZQVFJSWNzRWlpRHFhTXRweGxwQWlGN3BJdWVhU2tFV2tucEdoS3FuSzdPdkFYc1NieVNMWTdzOEE5U0FTVmtFUGdOOEdxY2h0RnVfMGFBTE1HZ0pWeDdmejkyNGd1b3FvcFllYTYzZFVvQmpwc1pHdzRLWHp1OEt0eVN5QWF4UlFkU2tnNW5yb2xGalJuMWh6c0tYUnVGS2o5SXhXT2FscVlBTlIyVkRURG5oaDVGN1RRRWpNWkNkdWRocUU5TmFjaDhNWFRRV2xCQVd4N3A0RE54aGc?oc=5">H-1B visa year-ender 2026: How Trump's immigration overhaul is reshaping the American dream for Indian te - The Times of India</a></span>
+</div>
+<div class="item-meta">The Times of India | 2026-12-30</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">58.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMijwFBVV95cUxQYXgybXdsVEJZVWhoSHpuZTNMOEpZQzMzNXIweEhCTTd0b0ZCSUFnR19SVVpnTURqSjh4ZEVNa29feV9VRWhmTkxfd2d6ZzgwUGtKZHVsdGFrbEZkank4RjRabEY4Vm9xVksyRnBFSTJWb192QXRySFlTeWNMRlJIeERlSW5GZzdDUVl1T3RPNA?oc=5">Marsha Blackburn will ban H-1B visas from job metrics - Nashville Banner</a></span>
+</div>
+<div class="item-meta">Nashville Banner | 2026-12-07</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">59.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSkR3b1BsbXdDa2NaTHM5YWs1aV80NHQyTW5VajI5N21mbmJ0ZXNqR1FWS3ZibFFrVW5XVG9jR1NZbEs2Q1JRRFpqeG5vbTFYVkZNa3JXRE53SGh1NXVXaE14V3MyeEZGaVNuMlN1Tk05N3lNZmxBQUxlRi1aeU9nWnVfanpmMXZ3RWV5SEVWWUtPR0NQQVI4Ny1OdW9OejBfTTBXZ0swRklYNnJua3Z2U2IyWlc3ZjlwUjJtV1RodGRETWdoMUVPUy1XVHJlZ3pkUXpFSmxRa9IB3AFBVV95cUxNRUdCbGNIU1RtWWxRdEVLS2xtSjZ3SkZQSndlazMzXzFfTTNKYTctdTBzZllLQ3ZjR3UtdTNrSUFTRlNkNjNsck02YUNlSE8tNWRzQ2NDREpHekpDSnczY240S3NOVXZBOENiVVMwSXFpTGJ6UHdWV1loTkhkX2NxQnJxam50Rk9CbUQxN2ZIa1FubWtBWDViRDRSNVZIY2swTFphRWdUYkJkRXZmMWp4cV9TSjlyS0MxcDAwSkxCNmxuTTBwZmxkZWxpRmVaUnZOS0drUFBjR2pEMHdh?oc=5">H-1B visa fraud: Indian-origin executives convicted in scams over the years - Business Standard</a></span>
+</div>
+<div class="item-meta">Business Standard | 2026-12-28</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">60.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSDktWlNiRjN3U1FsYmpuSFlVZ2hzSFhPQ2ZhYVJselAzdFpsYnk0alpMbERyZ01rMHdWRGthek90NXNlRWFaRjJoTXZBajVKalBjTThSSFhYWDhYMUNRc05QeXBDamhrLUdzanJxaXVuOTh6QWxIXzNHVmRFX3gxZEhBbktGSDhzVThPemdwWkkybXV3NG5CcW1pX3BNeENyNFN4WHd5TUxkcGpxN192TDlyc0tMT2lvX3V3?oc=5">H-1B visa rules and US offshoring review cloud India’s tech hiring outlook - Deccan Herald</a></span>
+</div>
+<div class="item-meta">Deccan Herald | 2026-12-28</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">61.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMizAFBVV95cUxPdUt4dWE2TV8wVWpDNjh4VHlwdDlDRHNRNENDMWR4UVpNTHZNUTYtTWpEYjZtbFJ3X3FrUHEtaUxMTE1QVVhFMHFsZ0xRakE4dFpiVFc3cjdwRl9FQm1SUVFnMFdnZ29va1o0dWVzME1EbWdKWFNmUUdESGZqcEtaX3JjWWdsNnRCNmp3a2x5eXBWUXlVUHhxMjhlVGk2OC1nY2pFN0NBbHhYcGl4TjNwNldPSUx4aG1Pa2hIUWJPT1RvdU1mTWpMVmlzSVfSAdMBQVVfeXFMTUpQTjVWOWlRT0VtVGhjV245ajVnUEh3QTFqYXhTNjMtT3J0akRxZDdHUF9GMXVVdW5OTk1rcDVPcTRva2pXMWpMVUJXUnJyM3dzMWtjRmJGejdWWDhCejZVdjFIZk5UelBNdXl6MlE3MG5oREpscVdVd3lnZmthel83aFU4dGNOVUJZdjE5TDJzaFpJMVhqSUg5SWVmUzhBa3F4c0diU09TYnMtbEFIcU82Wi1zano4NV9RWFBGN0VlWUVhb3Y4SUpPbzVsUEZvLWliOA?oc=5">Amazon, Google, Infosys get most H-1B visa approvals in FY 2026: report - The Hindu</a></span>
+</div>
+<div class="item-meta">The Hindu | 2026-12-27</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">62.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSkdpUmdNQkNuUVhESzdtNHRKellFUWRobUhwNWZUUnhleGlTZGdGMGRyLW5MZDhvQjRfRHlsejc3OHZ0azczVDB4V1JwalZnSXctbnNKVmVVTVZyaDlrU0xiSS16VHFDbzRKV2d5clFTRm5mLWIzS01wV2xaM0lIVzBqQ2tOb0ZZc2M5VU13X2ZKMjZOTzRZUi1GaS0xRGlPMlhBS2p0NkQ1ME1tcHVMSDFqWTFONkdDY19uU0VpRXl4WHdPTXQwZnJIclg4eEZWQW0tYdIB2gFBVV95cUxNRGdBT0hScTZqVjljR1YxbTZqeVI3aHhOSVBkbG1FaHlIelRuTHdFODJZTE5zUUsyb1FkZlZRcVMtakVwOHR3YXFWczItT3o1akY5TGRPZ2pkak1udHE2U3FWSmo4cThPZ1V3a1lGQ3ppeTBJNlVWR2xoYUcwdndHaFBwalZ5NDhOT3lvUnY1WlcxeDdwNllwVDZPdXlTTm11NFlXYU5XdnFjdGRCckNudFU5eWVUX2pybXhSbFh5YjljV194R0dBOXNjNVctQmZBQVlfZldPWklwdw?oc=5">US govt shutdown: How H-1B visas &amp; green card processing could be disrupted - Business Standard</a></span>
+</div>
+<div class="item-meta">Business Standard | 2026-12-08</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">63.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMizgFBVV95cUxQWU5jazNUUHRWRnhnbEQ4N3NEaDY4akhtR0xEYWlLa2VMYXRVM1dNU3pfR2ZJRkFQWUI0eGtZUzV3OHAycFBHSzM5NmN5ZURCUDdqelptRno2Q0NCZTQ3aS16QnlPOG03a1B2Ykp4RExGTXIyN2ZSS3NqQ2E2TGlWSGVTRWZUMUd2M0l3WGZKdE8xV2JNSll0V3lYdU9xbnRfdE1PYUV5RUd1ZTlqckIxaUZnX0I5djZIUXFubDhUTzBfMVdvbmJoYnpFV3U2d9IB0wFBVV95cUxNbVV4MlFjd0ZrOElCeXQ2SFZMc1ZBa0xJNXdzYVBCR190SUU3NnhyNDRrUk15MnYyZWliOVhwdE0wSFJzRVRXN0JDdndPV2JsRi1FVERlWTBjaWdjWEh2bHZ1VVR6NGJGQ3RfWEZfMUpGckYycW9LOC1Kc0lBUDlKMDEzdjFtVWI3WEhsejNMVDdxNVBZSVI0SjEtYzZCeDZBZFZKVG5IYUlzam4yOEJPWi1OVjNLb2UzV2JDTWhMa2xvX0JfX2tmN28xUWh0MWFVTmVv?oc=5">US immigration in 2026: H-1B, green card curbs, ICE crackdown and more - Business Standard</a></span>
+</div>
+<div class="item-meta">Business Standard | 2026-12-28</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">64.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMizwFBVV95cUxPZjFjalV5WHE3TkVrTVhQNDNGZktMeEIydy14S0cwd0lvZkp6eVBqUjhUekkwZHNicHBjN24wY001eERrTi12VzdCRFVCUEhrcUp1YVR2S2JXSzJqRnZPdl95bTB6RDBhQjMxd0Mwa2tEeWMyWXlVY0Uydk4yWGVfSVRIQ3hZYmZqT3JSQk50bEVUcy1ZbTNIRjNrcVNGYVhHcU9vanpJbG1GLURpSklmNWtvemNfek9KcjdJRnVRV0hzTmZ6M1ZNdjdmTHhlRFHSAdQBQVVfeXFMTzljWlgzcTFfcXliOGxKUmo2WVloUHVUVXpZUTg5Tm1OeG1DaXJuci1TbG9UYmlUemZ6eUdvRDFhdHo0Rkl3bGxudTRXbzFsUnNVSHNFNlJkS01fUVl5M1F0S2lFcVJ3eHJNLWtEQVJZeV9zY1NXQk9CV0dEUS1lODRzTFVTNnh2QjE1dV9GQTdfM0V1Q1E4UU9JczRsSVdNc1BOMUZDT1BJNk9IZDBpbDAtdW9TRm82RHFuckVsMlZYVzk5dk1kdEhoV0NfQlE3aVVLOXU?oc=5">H-1B registrations plunge up to 95% at TCS, Infosys amid US visa curbs - Business Standard</a></span>
+</div>
+<div class="item-meta">Business Standard | 2026-12-28</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">65.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxQaWtyREpzYXJTb0VZMXBKdENCSXVoaXl3ZWRvbDJEQmNveEw0X1dpUUJaWEZHNUhUWlgxTVVMcG5EVUNWY1BxMzl1Q2VqWGlkSnUtRUxDR1UteWxKdXhwS1dWb204R1JxdjBuZlFmZ3NJbHh2WV9wZnM0ZWJnNWtoXzI0bW4zd2c2ZXJZMTB0UXBrYnBrWGM0?oc=5">Will more companies need to end their H-1B visa programs? - HR Dive</a></span>
+</div>
+<div class="item-meta">HR Dive | 2026-11-18</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">66.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMilAFBVV95cUxPYXdKeHZCeG9hakZOY2Fzc1BjQUpHSzNEdnRycjdLanZuX00tWWtnVkhSaE90Y0c2aFdrcURtTi1kU0tPOEM1RkJQSW56Q1ZzSHBrVlc3TWFlVGxMMVpEQWhEOFJZdklNbUpqQnJrVDRqWnlCeTg5Y0Z1X20zY1ZxZGw3TmpqWmtoenNoS01RbXd4LXJB?oc=5">H-1B Approvals in FY2026: Amazon Leads as Denial Rates Edge Up - immigration-analytics.com</a></span>
+</div>
+<div class="item-meta">immigration-analytics.com | 2026-12-26</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">67.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMikwJBVV95cUxOS1hkcHZHcW5iUU00X1FPVnNpajgyRjBrd2lsUlJ0ZHpwNUItcGRwNHowOHhzdmpENU9QN1dFTlFpMXYtelhJZGFkSzRKMnQ0X3J5OGZ5TXF6RVFZb19mZDZZLVhYNHJPa2tHQ0duOEtnQWZkckRDZ1pjT3RIb2RmaF9kUnBxMERaUlhVS1I5ZFpBQnJqNXdhRGpTSEx0ZGQ5THpzRUJTX2RHd21seGM1eVduOGpqYUxsY1dpbkloSHIyaXc5ZkNzb1RTMU9qeGZMOUlFU2VfbjdhWXdmSnFvRjdxVTVJalBnQnFfUExnVDhmUFZGdjVmYkE0ZEhPYzZHaVRPQldMSWhXVC1rZ25YelpjYw?oc=5">New Executive Order And PERM Suspensions Tie H-1B And Green Card Sponsorship To Layoff History: What Employers Should Know - Legal 500</a></span>
+</div>
+<div class="item-meta">Legal 500 | 2026-11-20</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">68.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMigwFBVV95cUxNRlViVWZEbkw3OU93U1JJbTlCQk5GRGFLVFNMYUlBR2hHX2NCenNpeXZGdXhzSGxETGwtRHkzU3VtNHBvNUsxVlo0djhBUVpyaF9RdVplQXpzYlNpWURxUkpvcXJHSF9EWFZUTTNEVlEtT1N5ZW0wNjdQOHdhVzlKOUQ3NA?oc=5">Cognizant H-1B Lawsuit: Ex-Manager Alleges Bias Toward Visa Holders - immigration-analytics.com</a></span>
+</div>
+<div class="item-meta">immigration-analytics.com | 2026-12-30</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+</div>
+<div class="card">
+<h2>EB-1</h2>
+<div class="item">
+<div class="item-header">
+<span class="item-num">1.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMi8gFBVV95cUxOQy1xZ2FIWGprcF9JUm1xLTFjbHZxcWN6bkg5MWF0bXhGTGFqNGU5ZXhydUJINllOZXB6amVUUFZNT2duVW1GeGNIc3pucXozeDlHTzZKV0cySHVJZVpwTHlDLWRDX2ltRHhHQ0lPRkhZeFdxN1YwWGY3Vm5KalNpT2V6UnF5VTkyQWtqZjRONENhRzJtUmpadTZKTDNTMlNHX0lPS2w1SGJReGhmWVZ6UGw0N3VpdmtHS21pcE9VX1FNT2RORlNBUjllR1J6OUlReXFRNFo3ZXdWUXNDblQ2SVFPblZPUm1yR2RpV05KNVBUZw?oc=5">US doubles EB-1 green card processing time: Why Indian professionals may face longer waits - The Times of India</a></span>
+</div>
+<div class="item-meta">The Times of India | 2026-12-25</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+</div>
+<div class="card">
+<h2>EB-2</h2>
+<div class="item">
+<div class="item-header">
+<span class="item-num">1.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMi8wFBVV95cUxQdnBISG5wNFhJYmZzNFNZMS0wMnlHamtOS2doRnNwaGFFYlctUFNWUFVra21VbmtWTlVneEpBNkZaNlRvclhoOFQtSGpsbkc1dVR6XzJ4dzRYbF9sd2lZNVNPQi1QUFFCemV0UzZqVFpRUFVzOEx0T2xJZFhjdk9vZUdTN3g5dVJUa0EydDdFZlJoOEdvaVZEU1pjY3RNZ0JDOE54MEk1R1dUZjl4cGFnZWVQV0RONG5GeUk0R0t0T3RPYmZyZ0lySC1aem14a3VFUEhMSC1hck82VVJjU3dnRHRQamRNc2J4cVdWNGtGVEZrTzA?oc=5">February Visa Bulletin, EB-2 For China And India Moves 12 Months And Other Immigration Law Updates - Legal 500</a></span>
+</div>
+<div class="item-meta">Legal 500 | 2026-12-22</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">2.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNktUMWtkdnY3T3NjbTdsNGJRd0NEb3dXT3R3MjQ5akowakdueWVEMmFYRFQ3bnhWMm1HVjZmOTFqeHZ3SmZxelBWSTYzOXg4aDBlUmtNZTVpRlllUTdfbVhfLUdCWVpCazB0bFVlMHdETDNvcUJKVVVBd1BQNDlpdkxSVmEwYlR1YjVtNUo3N2huRldfOFUyTmh5b2s0Sk96MmM4N1E2RE9Ed9IBrwFBVV95cUxNVUFlcEx6TmlTZjJnVUVIZ3VMU19PckdLTUNvU3FjdjctejRMOXduRjN1MzdFaktuSkhfNkFVR1Z3TVhBMFZFU3VBTDgyMENBYV9NeHg5cUxuS3VyNURXcU1Vay1kMGJvWjBlQXl4NzYtNHFvejY2M2owS3BwTDktSkNjNUxtWkNjcmZMTkV4d0VLMC1vUHdnV2RQN0JEbndNWGEyRVh1MExlaEhVU05B?oc=5">January 2027 Visa Bulletin: EB-2 Final Action Date Advances Nine Months, No Employment-Based Date Retrogresses - The National Law Review</a></span>
+</div>
+<div class="item-meta">The National Law Review | 2027-01-01</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">3.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxOZERWcDhpWHpDbGhpRzRwUlVjQWtvSk42Vk1yemF3aUNmSGhRQndTdWZsejdFaGxuRXlBQUg0SFdScmtSR2lIY2JKOG9GMUl6eHlaTzQ4ZE9ybExfM0daZXdvS2Y5dUNUN1l2a09lMlNfUlRlazIzLURNYkdZcjg1Q3NDT29ZanZlNEdLakRtRzJGcVRUcnFENV9XLWxhR29UdTlsOWFtdGtnYnlSbldFN0cyalg?oc=5">January Visa Bulletin: which green card chart applies? USCIS keeps Dates for Filing; EB-2 jumps nine months - Nacionale</a></span>
+</div>
+<div class="item-meta">Nacionale | 2027-01-01</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">4.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMifkFVX3lxTFBkOUhzQ2l6eFhWcTZnLVh2WDNNaVNsbWE0aGxxUmNVQUVKUTB0cWpFV0pRN0h5SkdvNkVtSXl2bHpRSE5yajZSN3JtRkhkbC1Uay0xVkRsWkgzVmwyREdVbERMRC15OV9NLUV4OWRqWGw1a29tSkVBLTc3Ulk5dw?oc=5">January 2027 Visa Bulletin: EB-2 Jumps 9 Months - CASRAI</a></span>
+</div>
+<div class="item-meta">CASRAI | 2026-12-24</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">5.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMlF4Zzdfc2tUVnQyaGdZekxyOXFZTjI4NjRlRWtKWlk5UGRMSkh6dlA3d3YxZXBCVVk4S2ltUDBhXzVscjBsSXVmR2h3SVdibTYycU9Ra3ZtdmJHUzF5WmREMlpZVXdMbUJMbXJ0Ty1NdnBabVVCLXVhSktCZTlhdGVBTDZnRmMyWkZ1VmQtZmhuSGgxREdWVVcwSElTNnBfVDBncnBkZ0JPYVdMdnRaTUhYYUFpSjZ3NG5Fd2Y3RGFYSDY0SzNBSjFlLUJGcDBHM0lNZkxUdDhKeFE?oc=5">EB-2 India Category Advances In September, F2A Remains Current For All Countries - Legal 500</a></span>
+</div>
+<div class="item-meta">Legal 500 | 2026-12-19</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">6.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMipAFBVV95cUxPaFUxTGlmVnZNUW00SjUzOW1PdzkwTlNKTEFmSW9NTUpWLVh0aEY4WWJaN0FkOS1fOGNWU3RfTmxnTWZxSTlLZEg3X2dMSnZ5M2JyUlIzbEtYdVRyNjVmQ3ZtaXZyYTI3LVEyZE5wRzBFMk5ER1A1TmE3RkdnejhVM2xoQUhLbzhTTmR4WjBFdjNUVEpxYXEtdDBKTW5lMndKVVBuMg?oc=5">Green Card Line Jumps Nine Months for EB-2 Workers - Bushwick Daily</a></span>
+</div>
+<div class="item-meta">Bushwick Daily | 2026-12-28</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">7.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMi8gFBVV95cUxQWXRlalk2UXpMbG81ZEVuVWEzSGhja2VWRVRBRXI0Z2hSZHpxOEdmN0VUeGpaQXhPb0hselhnakJndHZ2VFZpXy1ILU5YR2JrSGxxa2lJS1JCZTVtQ29BT3lrTlJvTlQzaUJDd0hURzZPYktEX25KeGFzc1NpNEE2aDZqTkpjYTdsNkdBUnBRM3BqaW44anR3b252QlROejFrS19aUkVDUGhOcnJvSlJBZ3NjVG5hWE9FdExvNG1nLU5JZWNrRnVjN3FHQWc0OWViaXlwY205TEpCU3IyLUFkdEpWd1BiVE9raDRLSVR1TnJ6dw?oc=5">EB-2 India: Retrogression Imminent – Visa Office On Priority Dates, Demand, And Predictions - Legal 500</a></span>
+</div>
+<div class="item-meta">Legal 500 | 2026-12-22</div>
+<div class="item-summary">EB-2 India: Retrogression Imminent – Visa Office On Priority Dates, Demand, And Predictions - Legal 500 (also reported by 3 other outlets)</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+</div>
+<div class="card">
+<h2>EB-3</h2>
+<div class="item">
+<div class="item-header">
+<span class="item-num">1.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMijwJBVV95cUxOVW9XVDJKZld5SVJLZkNoTFU1cW15bUs0MEdabDR4dklyOXY4UmljZkRKRGNiWUtKUVFQWXRPUEpQbWJGODlDQU05WW5hT2ZtdjhfTktvTWR3eHE0R0xwNzJQVmNaNjFHaExiSGNNVU9OV2xZRXdsT1RPZjhTd3BpckRwSldLdmRVT0NSeF84T2YtbHAzdF9ydjk0MGVuRDR1Vk5JUWVMSm1wT3RZRlRLTloxc3o1VnRVRlBPYkhLcndqWUhSVV9IMzNVU1RhMlVPeUtLZkxyQkhqSmdycTVkeU42NmhndjF2czJHVlJyVmNYS0gwdmEzLWc1MXdnbm1tNHM2WWdaVkF1N0tqMnl3?oc=5">January 2027 Visa Bulletin – Advancement Across Employment-Based Categories, Final Action Date for EB-3 China Advances Significantly - Fragomen</a></span>
+</div>
+<div class="item-meta">Fragomen | 2026-12-22</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">2.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMilwJBVV95cUxNWG0wVFhzeDVuS1ZLRE5NWVFXSEliSEE3NEVpbFZpemlSWDdGV3VkbXN4UWpTbzAwazBGTjBYR2dhNkUxMWFpV2tFbW1TWnAzU1g2LTZQTnJtcUtpc1EtaTZTZHZQV2V5dkRrR3U1ZENYcmJlcjdmSGlFVTFsOTg2bUxDcHpvdElVY2o4QzI5SGFvMTNpeFhIMERTVVU2WkVJZjUwREpEQjNCSzdjWUotWDE2VHlKQVF5anBXTzhoQjNhVmcwbE9vYThYdW1PU0NvVHVSR1pwbjdORjBCUnVIem5HQjFQREpFSDJyVEk3ZlEyT0F3ZU1TQmM5OFNEbmwyUG9YYW14bTRoX3ZhanZtbmxnTkpqdXc?oc=5">February 2020 Visa Bulletin: Modest Movement Continues For Most Countries; EB-3 Worldwide Still Likely To Retrogress In March - Legal 500</a></span>
+</div>
+<div class="item-meta">Legal 500 | 2026-12-17</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">3.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMiogJBVV95cUxNZEYxaU5HeFdyaFlEc1lLeEhnalpOaHAtX0otbDlfd3VUQ2M4bVN1MDQwSjZCNnNKOUQtdmJabUpaTURaU3gxc19pRi1sN0xfNXJ6dzJwZ1ZvOFpGWVVGd3IydXR1cVNOXzZWek9UYmNvOHZyQjRxT1g3Skx5Y2xaZ0hPNVlTa3hWaUZRTWxjTE5NbkF4VFhrVDZPX2V4UTJXd2dSVVlLUFlzQUhESWxlWFR4YWk3SnRrSFpnVnpQbWVCbnNHU0hOQ0d6VnYwR0t0bUpMY3ZvYkphS254N3l4Y0dFdDJyWVk3VWpLb2lCSUpybUYzS2JQbC1jRVA5UmVnX1VaRG1ERFowRUh6QUhHU3g2ZGtGT2JhOEdueE5ZdFVKdw?oc=5">Employment-Based Third Preference (EB-3) Cut-Off Dates Advance On The Visa Bulletin For All Countries Except India And The Philippines - Legal 500</a></span>
+</div>
+<div class="item-meta">Legal 500 | 2026-12-22</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+</div>
+<div class="card">
+<h2>Cross-cutting</h2>
+<div class="item">
+<div class="item-header">
+<span class="item-num">1.</span>
+<span class="item-headline"><a href="https://www.federalregister.gov/documents/2026/12/11/2026-25225/improving-wage-protections-for-the-temporary-and-permanent-employment-of-certain-foreign-nationals">Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals in the United States</a></span>
+</div>
+<div class="item-meta">Federal Register — USCIS (DHS) Immigration Rules | 2026-12-11</div>
+<div class="item-why">Federal Register :: Request Access Request Access Due to aggressive automated scraping of FederalRegister.gov and eCFR.gov,
+  programmatic access to these sites is limited to access to our extensive
+  developer APIs. Please visit FederalRegister.gov...</div>
+<div class="item-summary">The Department of Labor (Department or DOL) is issuing this final rule to adopt amendments proposed in a Notice of Proposed Rulemaking (NPRM) to revise Employment and Training Administration (ETA) regulations governing the prevailing wages for employment opportunities that United States (U.S.) employers seek to fill with alien workers on a permanent or temporary basis through certain EB-2 and EB-3 employment-based immigrant visas via the Permanent Labor Certification (PERM) program or through H-1B, H-1B1, or E-3 nonimmigrant visas. Specifically, DOL is amending its regulations governing the PE</div>
+<div class="item-badges">
+<span class="conf-badge conf-high">Tier 1 · High confidence</span>
+<span class="affects-tag">AFFECTS FACTS</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">2.</span>
+<span class="item-headline"><a href="https://www.federalregister.gov/documents/2026/11/17/2026-23370/modernizing-the-labor-market-test-and-improving-protections-for-us-workers-in-the-perm-immigrant">Modernizing the Labor Market Test and Improving Protections for U.S. Workers in the PERM Immigrant Visa Program</a></span>
+</div>
+<div class="item-meta">Federal Register — USCIS (DHS) Immigration Rules | 2026-11-17</div>
+<div class="item-why">Federal Register :: Request Access Request Access Due to aggressive automated scraping of FederalRegister.gov and eCFR.gov,
+  programmatic access to these sites is limited to access to our extensive
+  developer APIs. Please visit FederalRegister.gov...</div>
+<div class="item-summary">The Department of Labor (Department or DOL) proposes to amend its regulations regarding the certification of job opportunities offered by employers seeking to employ aliens on a permanent basis in the United States. This Notice of Proposed Rulemaking (NPRM or proposed rule) strengthens the standards by which the Department receives and reviews employers' applications for permanent labor certification and improves the integrity of the overall employment-based immigrant visa program to more effectively protect the wages and job opportunities of U.S. workers similarly employed in the United State</div>
+<div class="item-badges">
+<span class="conf-badge conf-high">Tier 1 · High confidence</span>
+<span class="affects-tag">AFFECTS FACTS</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">3.</span>
+<span class="item-headline"><a href="https://www.murthy.com/2026/12/22/my-green-card-application-has-been-pending-with-uscis-for-well-beyond-normal-processing-times-if-i-file-a-writ-of-mandamus-lawsuit-can-the-federal-judge-approve-my-application/">My green card application has been pending with USCIS for well beyond normal processing times. If I file a writ of mandamus lawsuit, can the federal judge approve my application?</a></span>
+</div>
+<div class="item-meta">Murthy Law Firm — Immigration Bulletins | 2026-12-22</div>
+<div class="item-why">My green card application has been pending with USCIS for well beyond normal processing times. If I file a writ of mandamus lawsuit, can the federal judge approve my application? - Murthy Law Firm | U.S Immigration Law Murthy Law Firm About Us Law...</div>
+<div class="item-badges">
+<span class="conf-badge conf-medium">Tier 2 · Medium confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">4.</span>
+<span class="item-headline"><a href="https://www.bal.com/perspectives/perm-processing-times-faq-for-employers/">PERM processing times FAQ for employers</a></span>
+</div>
+<div class="item-meta">Berry Appleman &amp; Leiden (BAL) — Immigration News | 2026-12-21</div>
+<div class="item-badges">
+<span class="conf-badge conf-medium">Tier 2 · Medium confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">5.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMinAFBVV95cUxPOTZSNnotX1JEc3Ryak9fcTFaZjhpMXM2Z1diZHV4N3h3Q3RJV1lSZTJtUGNoSFVITTV4VERlUXR3aVRYakU5WFo5czZ4OGVMbGRkM1lnVnNqT1B1eHh6ZzN5QlpNVERRMmEwWjFmVVhaZEhPN0ZHSF84U1laRzZpT3ZySFQ1b3BRb0xsaEk2cWFDczNSRmdOa2hjY0Y?oc=5">March 2025 Visa Bulletin Updates - Legal 500</a></span>
+</div>
+<div class="item-meta">Legal 500 | 2026-12-18</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">6.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNXNxNlhWOUJNQl8xNUdXTFZZb0J2SDN0bTFBdWhxVmIwWnlSaGNtaFVYVmxaMnBxMk4tbVQ5NTBKNXAtekh3bDYwS0JpbjZ4Vm1TbzNBVGhzckVlOXVjQm53aXlSWUhDcF96Z0lxYzJoQS1nTENwdDNHcVJfLXBxd0pFekxwR1JGRDVR?oc=5">Green Card Applicants Risk 10-Year Ban Under New USCIS Guidance - Newsweek</a></span>
+</div>
+<div class="item-meta">Newsweek | 2026-12-22</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">7.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMihgJBVV95cUxPZ1Y4c2pmMGdDVEt4ZDU0SFVxZ3JYUW9kWHoySkFfSW91WjhyRXlwa01mblFOR3Y0aS1VWHc0eEhKV0wzNG45b1FFTEI5SHpweFVaQXNHVmIwa3NFbEsyQ3VFaGdKaFdxZGluemN2MEJsUGVxZ1poZG1EM0g0ODhCVU5sVU51bllmMndJWmVFc2NNQmJ6endxNGJtT1VVV1R4VUc0OElOdkZJZ2xzZmRMMFMyZnZST2xpWmZ4b0FwTlIzd2FySUNVT2o0Q1Z1V1hwSGN5bHNpTnhsVUNNQTRWMHJtVzY4dmtVd0NFbDB3SHJaV2JDelkwX1pPeWlRcEFQN2VfYTVB0gGLAkFVX3lxTFBNZll3dGxpZmZ3UHFKWjkyRGU2RjY3RmNaNTdibTRtOVNqQlU1eENOY09rN1VUcU42UGpiemJCbGhXNUNuM0pYdmJseUdISTdvdUhvWEczSjNGTnhBSDJPbE92dnFKdzNqNVc1WUpYam5wdzRXUFczUm1CY2x5ZFJ6Tlp4NHJiZ3ZKVk5DUnVuVlRUazZkUXdxVmlHR2RxYlZkUjh3NnRuM1RTTktvcGtuNVdEUHE2Ym1QbWZocWVIT01EdFBMSGpRdG93dHFMR1k5R3p5R2RyZmdjdjBvQlBXZUxfc2VuSXVVQzUxTkRGTkpYQUNCUmVtTzhLM1hBZVlWZXMwQ3dVMGMycw?oc=5">US Green Card rules from January 2027: New investment limits, address reporting rules and other key updates - Education Times</a></span>
+</div>
+<div class="item-meta">Education Times | 2026-12-29</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">8.</span>
+<span class="item-headline"><a href="https://www.bal.com/perspectives/the-employers-guide-to-reading-the-visa-bulletin/">The employer’s guide to reading the Visa Bulletin</a></span>
+</div>
+<div class="item-meta">Berry Appleman &amp; Leiden (BAL) — Immigration News | 2026-11-30</div>
+<div class="item-summary">The employer’s guide to reading the Visa Bulletin (also reported by 1 other outlet)</div>
+<div class="item-badges">
+<span class="conf-badge conf-medium">Tier 2 · Medium confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">9.</span>
+<span class="item-headline"><a href="https://www.murthy.com/2026/12/22/january-2027-visa-bulletin/">January 2027 Visa Bulletin</a></span>
+</div>
+<div class="item-meta">Murthy Law Firm — Immigration Bulletins | 2026-12-22</div>
+<div class="item-why">January 2027 Visa Bulletin - Murthy Law Firm | U.S Immigration Law Murthy Law Firm About Us Law Firm Attorneys Consultations Hire Us Client Service Online Services Foundation Contact Us January 2027 Visa Bulletin 22 Dec 2026 Posted at 16:39h in...</div>
+<div class="item-badges">
+<span class="conf-badge conf-medium">Tier 2 · Medium confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">10.</span>
+<span class="item-headline"><a href="https://www.murthy.com/2026/12/30/how-and-why-employees-and-employers-can-comment-on-the-proposed-perm-rule/">How and Why Employees and Employers Can Comment on the Proposed PERM Rule</a></span>
+</div>
+<div class="item-meta">Murthy Law Firm — Immigration Bulletins | 2026-12-30</div>
+<div class="item-why">How and Why Employees and Employers Can Comment on the Proposed PERM Rule - Murthy Law Firm | U.S Immigration Law Murthy Law Firm About Us Law Firm Attorneys Consultations Hire Us Client Service Online Services Foundation Contact Us How and Why...</div>
+<div class="item-badges">
+<span class="conf-badge conf-medium">Tier 2 · Medium confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">11.</span>
+<span class="item-headline"><a href="https://www.murthy.com/2026/12/23/uscis-may-re-validate-advance-parole-after-an-i-485-denial-is-reversed/">USCIS May Re-Validate Advance Parole After an I-485 Denial Is Reversed</a></span>
+</div>
+<div class="item-meta">Murthy Law Firm — Immigration Bulletins | 2026-12-23</div>
+<div class="item-why">USCIS May Re-Validate Advance Parole After an I-485 Denial Is Reversed - Murthy Law Firm | U.S Immigration Law Murthy Law Firm About Us Law Firm Attorneys Consultations Hire Us Client Service Online Services Foundation Contact Us USCIS May...</div>
+<div class="item-badges">
+<span class="conf-badge conf-medium">Tier 2 · Medium confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">12.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTXRMeWZ3Skx0MkNuUkNQaEpXNXJiYWI4Z2M2ZjEwMUxiMndOa0V4NmtwalBfak1rd0l6ZWdHdE1BVXhWNjhxblRKaWM1b3VzOS05ZGVNTmx1SVdNbmp3dDEtNUM0Yk02WGk3OXpsR3I1ZGxsZUtKaEU0WEpOazgyWXpyQmdYX09QcXdrQnV0ZHJEbWNwb2VUaUJqbFRsNENaRlZ3eUVLRGF6bEhTaDI5cmFtNHNhMkdTQ2pCd04wdjE0UVMtMTVMRWFrYWJQZzNwSVVYN2tydw?oc=5">January 2027 Visa Bulletin: EB-2 and EB-3 Dates Advance as USCIS Accepts Dates for Filing - Ogletree</a></span>
+</div>
+<div class="item-meta">Ogletree | 2026-12-23</div>
+<div class="item-summary">January 2027 Visa Bulletin: EB-2 and EB-3 Dates Advance as USCIS Accepts Dates for Filing - Ogletree (also reported by 1 other outlet)</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">13.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxNdERLMWtFamZrRFBMOEc2RFdPdGpXc291Y3RWQlE5MHppejlSSlZiWkxUOG83WUNpMXdnX3FMa1N2TkFZMWxoRHlpMGVDVGxXX1l2dW4wdXJpTUdPMUdLaFVPMW13dFFLRjBaaGxZbEUwNzJucmhUTGNfLVpCeS04ODZ4NGFOSVJQTGVqU05UMXFGZWRFRWtuZ3NoMmJKNGV0Y3FxQVMzSDFMYV9TUW9JX3ExMGt4dmlINUE?oc=5">US Department Of State Releases May 2018 Visa Bulletin - Legal 500</a></span>
+</div>
+<div class="item-meta">Legal 500 | 2026-12-18</div>
+<div class="item-summary">US Department Of State Releases May 2018 Visa Bulletin - Legal 500 (also reported by 2 other outlets)</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">14.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRlk2WXRPb0RvT3NhY1BjVUNqVnNzbkFycTBwZTZEeFBqNHdDX1pCT0ROd1R4Z2ZWMXVlNDM1RHRmdUtHNE9ZSVA3V0NsckFVLWh6WENrRW9KOFVoTTFxQUFhc0plVEJqQ2F4Q3UySFhCaUlsN01fUnBKeVdwa1dJbFAwcmxCd21zR2RYSjlrSXFlYkxJUlExdzRRMUR6QkkwOUU4RjdCWDBjQ2FRb181SUFBSERpbHNFaGxF?oc=5">December 2026 Visa Bulletin: Green Card Backlogs, Notable Advances, and What Lies Ahead in 2027 - Chugh, LLP - Attorneys &amp; CPAs</a></span>
+</div>
+<div class="item-meta">Chugh, LLP - Attorneys &amp; CPAs | 2026-12-01</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">15.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdllPMVM2S0p6YVBfUHR2RzRsNkNSYkhGWkV6aTB0RTZLQzZtNm9WSDY3aUR6TXItYjZDZ0JfVlUtMjBYYWRrYlluRWpSUUE5X3VEVm04NU5LakItYmFoT2l0X2VBTTRYR0FWTGF5dy1va2JJLWFmX3VKbnRPak81eXYzZmpmSWwyUFJSTFJPRFM5amJNR0huUGVPUlc1MnlHeG5KOWk3VnlLUHhSUE52Z09YeTFtSTBmbERiM3BKUU0weW1JMmppUUNYSWg4SDFVQVZjMWVvdk5mSzDSAeABQVVfeXFMT0xkb0NoaS0yRWlCNGV0cEtMLVA0Y25PeTJrLTczQkdkR1JYbWlvRVluMWdfWUNTbGl1S3phSjVaTGRMSTdOd09Ed1Jub2FPUWdldTVqZXFkSVZUMkIxOWNuUG8xZnpiV25ZbGZWZTN5Q0V3Rl9zRE1vakFka3FObHVJcDhUZHNoOVY5MWFwcVhHTmgtcTAxQktFWnppdmd2Qi1aYTZSVjF0SXlVUHdtWU5fNEp0WWJseXhITWtiVWU1VkFtam5rU2JjcWhsbVJZeHU4NGgyXzNaMF9PVFdpNjA?oc=5">US Visa Bulletin December 2026: India EB-1, EB-2, EB-3 dates unchanged. Check details - Business Today</a></span>
+</div>
+<div class="item-meta">Business Today | 2026-12-31</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">16.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMigAJBVV95cUxOSW1ZVEthZkdxcWlUNkl0czRzQUpxdVlRa1oyTF9SS252VG1EZHRLc0dheUVTN0pGMUNTeXNGT3hpVngxMWdMSWYyeFRJZUppZnB4TGN6VWRmVjRFWWRwNXRpbHpKaFU1eUtVZFBDLUpTSnlLLWhZX3h2Mjh2cXJZbmhLcFAwbnZ2ZEFEZEw1SzQ3TXdIa2x1RjlsLTNPRUZ2Skc0YzZPVTByNlUyT0VrSTk2QmsteE1leGp3b0N6amJLdjl6ZzNLbDR4QUU5Z0MzbjM4SVB5eDd6N1oyajdwTkR5OFNwV0loYW42S2FUck1MTEZselNSQ0QydmxPRENK0gGGAkFVX3lxTE5iQTktZzdXYkNURjJfX2pLSnhaeEZBdEpRVkRkVjgyN1hxQTQtdlVHeHN0Snc1MXQxMzVZREx4c2J0WG5ralUzQ0RGMzhVZ1NKc0VGaks4VGZMTmZfN0NGUkQxTFlLR1BuSHFPZUxFeEFzMUdEeXVENnhLNlJfSFNPeU56ZHJmTk4zNHNtazgyRGVpVV9LYkI0dmFidVItTkpwMmxkYzBSOG9peTVPN29OLXVRc1RyckFyS1QtZlFLYWsyQzhBaml3cFdwN0pzVmIzMEZ2STRxa1l5YzEyXzJGMjF6S2NuSHVUM29TYVdZeWM5ZDRidWViU1JGQ3hldldYS2xLNkE?oc=5">US Visa Bulletin January 2027: Relief for Indian Green Card applicants - EB-1, EB-2, EB-3 and EB-5 cut-off dates advance - Livemint</a></span>
+</div>
+<div class="item-meta">Livemint | 2026-12-23</div>
+<div class="item-summary">US Visa Bulletin January 2027: Relief for Indian Green Card applicants - EB-1, EB-2, EB-3 and EB-5 cut-off dates advance - Livemint (also reported by 1 other outlet)</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">17.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeTZQQXJud0MzQS0zRmk0QV8zdXROVnF5bW1LYnUyRGRHZmRGYUQ2OVVRV2JaVzNCQzhsdjRaYVJoRWVOaEFqelN4aVZWczVxLWNyMWNhSFp6UnFyeGY1RE9NVkd6LWZ5TGpQQzRtU2p6Mnpac2xMNmIzNUN5SXA4OHJYT3BGZGJEaGU2UFBxOTNjRnZWSWVKUS1wRlRJS1hOcXAtaGZaSkduOGw2MFZxR1NlbGxmazNhSmZTNDhCbkpNUU5LNEdSOTNScFQxdFVwZmRScDZ4c9IB3gFBVV95cUxNUFF2SlR0QlZMeHVVNGJZei03RFNBdk9paFdmcXdkZmtlQ2oxS1BTN3JCM1RxWjg4bTZvMDdrQmcxSHBsbG1pU0pQWnNFNmpMYlY2R3lxLXdnd05wcm5jYW1qMFdRaXk0WF9Xbi1Vc2VWTTFJSmhZMGxRQ2RBMTdTMm5MQlVoaU1USWM2Rmg3TmRfY3lUeEpXN1BLNk9Dcm1oU2EyZGdiV01hQjZLa2J5NUd3dVBCTU9DRkItVzZYRU14YkVLYmU1SVktbGMtMXN5RVlRYjdqY2E1OW81Mnc?oc=5">Waiting for a US Green Card? What the December 2026 Visa Bulletin means for Indians - The Indian Express</a></span>
+</div>
+<div class="item-meta">The Indian Express | 2026-12-08</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">18.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMi8AFBVV95cUxPQVZ0bThyZjR2aUdvN0JMZXIwMWtJeDB4LW4xY3U2TVQ1T3Zsa3RESDhIcXYwNDhiQVkySnRna280TElkbnZDWWMxeHJvY3ZycFg1TWFqcXdmem8wNUJpemo5LVVUNFQxSVpXdXlNYlRqeGFwV0VuclVpX1FWcUdrQUdJQTlCbUNGSnpJWEtOM0VwSVhtOXMxX21xbHpHbzhKaVhXeFQ4YjZPU2tVWG9KYk5SY096VlZSNFA0QWpnajNtUF9mdWYtQy1NX2Q5SDRrSDFRd05MOUhZN21hNGxQV21Kbng4eTZhTE9zNXRoWEXSAfYBQVVfeXFMTmY1RkY2S3hNR2lnZzNZYjlTTF9hMmJ4TDFNd0o0TmJyNXk3aUxyLVEwUmpmdGZOTEVSUTl0NUJkcUY2MzZLbmcyQ2NfNXFROFJXWmlaclZfSGwtQVFJZk1SLUxDX1JmY19Lekx6STBlYkNDNGpFZ2JUR0xVZVZHdUExa0kzd1RyVjJiMnV3b1JOa0JhNmtiQTJnTlRneDZwVE50UERBX2V4M3gzYWtnNzZfR19CZVNzb21rLVF1V2ZNOU9hUVRnVEJ3Q25GbUxrYTFHZTd6ZnZGMDBjN0ZGenF6NUlLMWNFNVk1UTl1UHBYR0Jybk9B?oc=5">US January Visa Bulletin: Most dates stay put, but some Indian green card applicants move ahead - The Economic Times</a></span>
+</div>
+<div class="item-meta">The Economic Times | 2026-12-23</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">19.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRU9EUldSZHBDUVNIbDhMN09qWi11dXBmYlpNa3hDV3ZTY1hCbDhFMTV0RGxGZDZXQzgxRXNoU0JCM1RCTnlXcTh0X2s1RFN3ZUVidVRhYVFXczZBdGd4MzFiZFJBTWdpb0Rwc0hZSkZzdlBPZUNYaVIydEctdTI2cTlHMWF2VDBKZjJqeVFMN0h6QWQxS2E4Ty15ODJKQzV5WnVOUGZZaTdjRXhKVFBPVW94djY0NWVXWlowVkVVVEhhcTlJU0ZDbFR2RkNhLWlL0gHXAUFVX3lxTE9LZkhydVpuUVNQVUk4M04wT0VOVnhsNWhyRnpYd29DZ0Z4dE9ydVVwejNNX0FRTnowMXlLdld1Y3M0c2p5V1JPenJ5NUxUSkRZWUw0U1dvdjktbGVnSG9BZWl2Y2U2WHA3Wk5FdS1FbElmLXdpZXlYRjNod1B4UXMtRWVTa1Zoc3J0SUUyNXhxOWJ4NkJvZ3VoSXd0RXNkOTVlYXFNNWxZTDBwczRIUW9reThCYVNXbzc5Q0xWWThqQmZ1Q1M5NExJUW9XN3FoU2ozdzVmdG9B?oc=5">January 2027 Visa Bulletin advances EB-1, EB-2, EB-3 dates: What changes for Indians - The Financial Express</a></span>
+</div>
+<div class="item-meta">The Financial Express | 2026-12-23</div>
+<div class="item-summary">January 2027 Visa Bulletin advances EB-1, EB-2, EB-3 dates: What changes for Indians - The Financial Express (also reported by 1 other outlet)</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">20.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMijgJBVV95cUxPaVBQNGNzaTFzV05QOEVndjh2Q2VaN0ZLWFJLb09XSXhMcDVWSUsxdENmUGs5Z3o2LUVSRC10ZUdCcjNJa3kteXVjLVVJNFpCYXNtVmlYXzJkTTcwUmJRZ1c1Yi1Xei1rWVltTkhIdWVSTUZZQWN4SHZtckVWRXdUaWF1M0hxczhlTkN2OEstU3RMWGhYVW9IV2lHbGN0d0FYM1haMVk2OVRPOURSbDlYSUdVWm1sWWdOMmFiTVFtOGhfX3lNWVF1c2o1OERidEtrampqZF95bU9WWUhwSzkxR1EzVUduVXVDZUl0aVdhWXQ0TExGcEt5Tm5CMEF2cjlKa1JZMWZCNU9wRTRZemfSAZMCQVVfeXFMTWRuMWYzSUNuYzQta3ZIM2tsTUFvOUtELVZMYWFOQWxsUlowenpCYlA0bkJBMXhRWUMtWFRiVnFlT0VjSmgwY2NmNVk2WUtxczVaZ24wcWVpUHZkcmwxSTlCX1RiWkJBU0VodHg1aFVvODI3NHl5R1ZOWFktUXZha2tpYV9qZW8ta3BuX1pCTVc2OUI1ekl0bWZiN3JXZEdPWnlrMFJRNlJHYmZkb2xWYUs0MUFNQ0N2cHEydE1PdjJfMDFranJZbDhqRGdlVzNHUldmNndNYWFXN2ZpU0N5TTBleG1TemJVcDN0ZVl0YWNoSUJGbE5FWjhUV0xyVm1NeVZ3RGppcUV1Qy1OcEstXzRDMVk?oc=5">US Visa Bulletin December 2026: Latest Green Card priority dates for India, EB-1, EB-2, EB-3 and Family based Visas - Education Times</a></span>
+</div>
+<div class="item-meta">Education Times | 2026-12-01</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">21.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZDk4TmFKSkJ3VHNTeXNGOEx1R3ppNHVKTVRwSlNvS0FKaVg3b29tSC1BVVdYN01SQ3Y5LTJzdWRRM2laTmZlaDFwQ0VrUXItX1NLM0syS0ZaWnhkOGRIT0pLa0QyeTN0WDZPeEU3SlpuYVZMNllzUjNqR2xzOHV6NlZ4TDl6UU5sRmhGSkFrUzJqTUZlNXdxMUxYMGgxWERtWnV2LWhUZDF6a2lqR2ZpamV1ejBtdW5S?oc=5">What changed in the December 2026 visa bulletin? F2A moves a month; F3 Mexico and F4 Philippines jump a year - Nacionale</a></span>
+</div>
+<div class="item-meta">Nacionale | 2026-11-30</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">22.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMifEFVX3lxTE1ucFNKWjlYSGsxNTlVeE8zMXRfQzkyMjRDMGlnSkZoaUYwSDYyR2NtZWYtQjdLQzBjVXFTd1ZDMERIeHk5c0M4bVJudHc5Q25Uc0t4QlNCQV9STWwzZmdxQnZjMVA0cDNRQ0REcHI2VHVpV1RINXRpdVdTWlc?oc=5">January 2027 Visa Bulletin: Dates, What Moved &amp; How to File - immigration-analytics.com</a></span>
+</div>
+<div class="item-meta">immigration-analytics.com | 2026-12-08</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">23.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMi5AJBVV95cUxPekdJX0NaQ04xM1dRU1JWcTExRFVhOXo3Zjl5WTNkUzlrOVNlNnl2UlF5dTNTWUlpZGJIOWZpVTdDQjlmdnAwaG40SmwzWlpQandWcUsweHc3eW50NU9jMDFwS19mMTNuYWE5Umo0d0x0a3VId0F0X051LVFjZTBVanRyN1ltbTNoOWNvaDJmWWNMMVByMWtVczJmRmQ4T3E3VGtHWjhuS3BZZXE4M09wSWNMTld4VTNpWDFsXzY5U1NLWmprd0E0X2Q0WVc2bTB5ZlpfTlZBb3hBdkF1emFlTWtKZmEwcV95OEt3WkFzN0pSMUF6QmlCTWVPY1pMNU51TGdZT0NzUFRhOGdwNFBXQ0t2UjFvRFlHWHdMQWV2Y09SRDRYbWJjdTVVR1NZREJBWUU3SVZlZjhoc2F4SDAwb3JHUndVOXFZbkNOblozdjZXcldYMmpDSWpSMlJFODVaX0tJMNIB6gJBVV95cUxNZU9CNTg2RmhKYk04Wjdob09xeWV5R2Z3aFZNRlpJUW10UmhWWjhmSHdYRjVGVThITDl6ckpMdTVydWNjWWRURVBqanJNWG1VcHZhYXR2QXhxU0NKX19mUUhxeFQ5ZlIyaHJqMHVfOFByRklHOHB0WHZoanZyOVhlTkM3VDlkQjlNZ1pKZjkxaDNqaUszNmxzZVN3VkVVUU9meXFmX2ZLTWk5dklXV2ktVlFpSlA0OHFkXzVkZDMtaXM1RUVWdnFFMk55RDZOYWlYck9MaEoyZXhHMXFuWHBneWNEQ2JITmZLT19oaFJqNU5MSkNwalk4MHU1VFdlZm43MXZJX2ozenRQYm02S0pTZHR4Ml9rWGNvNVRkc1FYVnZQdEdZWkl6Q1J2YXF4bHN0MHVTSXVxWkdOTjNqdlFUdU94UXZIaGNodlRWbHFUb2JCQ0NyUWY0Z1VZMUFwcWhBZU5UUExRQ3U5dw?oc=5">US Visa Bulletin December 2026: Six-month jump for Indians in sibling Green Card queue but no good news f - The Times of India</a></span>
+</div>
+<div class="item-meta">The Times of India | 2026-11-30</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">24.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMi2wFBVV95cUxPMlJCeGg4MGMyMjlsMDFvMEl0LW0ydmQxQ3NfR3p3NkdDU1VTZHNzaUJ4Qm1NeVBrTTlaLXhNRG16b2dXd0xlSjdqSkNoaERucTRPTFJROUVsUTc1b1RRMlFSVWZoWUVhS0V1bmNLdkRIWXQ0V3ZES2VGS3NJRUJxU2QzejNOamV3UnVJVjRzLXFoVDJBMlNHb3VobHZzd0FucHQxaGtqbEpsazRMRUdXTEVFYkEwVWYtZUNQNkZySzM3RGxlc0tYZE5kWnlEOUFVTl9KUHd0YXNBblHSAeABQVVfeXFMTV9vSkNldF9YMXM5aGtDMXhpOXpscjIxd3VaZmVld1dxOEN0TnpidTB4UHFCQ3U0ZUJVdlRWYUNsSVc5Q0xCcFhFQUl3MkdHOXpBVjN5ckVSeERRb0x2MnNJMzUxbEVKWWNlN3h2bW42NGw0MGszaDMtY2lsU2dzS0VpSkVfOGhhbGxMaXF4YWNscGVrSjBoTFJfRW9NQTU0YTdYaDNxMTVXN1FTUkdITzdmd1JhWHRFbkJFNWRoNE9laEVxQ0F1WEdLLXJxQndfYTFaSTU0Z0J0UVlfcDhmTzY?oc=5">US Visa Bulletin November 2026: India EB-3 advances, EB-1 and EB-2 remain unchanged - Business Today</a></span>
+</div>
+<div class="item-meta">Business Today | 2026-11-30</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">25.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMiggJBVV95cUxNd3o4SFhwQWhDUE1QMTk5TzduRGNoMnRjdV94R25lQ2E4ZzlVZ3BBQ3RrSkc4WDIwbGMzWXZ3dEF6U3lWWXNiY0xETWhCaVdzYTEyUDJsZHJJeXNSYThTQk1INXFuTVlHaU1pZDlNbmlYQ1MyZThHVkwtRXVpN013MktVYkY3QzJmT0RjNG1BYl9QcHFvbUZTLWx5emVMSFBoUVE3N1pGUHZiSE82eXBrRkM2VHUwd0JRVnp1SmFKZVBkckMyWWk5ZGIxenhqWE43d0dXS2pPdDJiV21CVGpXdlJXTFRTdTI5WUZjVGZJOFphSFZ0UjFTVUZZMVhDRVVYaXfSAYcCQVVfeXFMTUVnby1rWW9tZGhKcUZfOEdxZ0tTY01DTVkwTzNuTmZSRlJhelcxZkllOWVTYS1sMXE2cFd4S2lhc19ENWVRejBOMXdrM1NuV2RIVzVWRk9Rb2pabUZPajRGc2hmZk1fQW1xUmdWLXdVSlNYRFRTbURJTGlsQlpKazZFdEF5dGhReHpUTDRyRGxkZ01ZTnJrWWp2T1J3WEFIOUNmUFR4ZTNQdDdmM1FxS3RDek1iWkdJTzNNM3NuWW50UHVobWEtQ081YV8xd3VZcFBEU0h3Nm80STY1UVhDUmxyM3A5ZHNJbVJIeXhsVHdsb284MXBjVFU4N0t1RGxtUW4zTDlaQms?oc=5">US December 2026 Visa Bulletin: What Indian professionals waiting for US green cards should know - The Times of India</a></span>
+</div>
+<div class="item-meta">The Times of India | 2026-12-03</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">26.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWk8yeEtkRm1TRDY3T0VpenVQUlc4VmktREhsWFhMWmxpWVlfdnZ1SlI4aXFGcmotVkpxVGJqNThWZ2N5b3h0QXRJS3NEN0kyc3Fkb21zR2FmSEFwelpVcll0OXpSZUQxSTRpRGNuYkxIdW5naEpiTld5VTk0VWJ6QVVUTDhYTEJQRk5rT0tmRnR1cllqdWkxRkFscGx5Y2htcmswblM4WXA0dnBlbWw4ZWc2TXdNbzdjSW5RajRwUW4xQ3FWdzVsdnNnUFF5RGNCc0RhcA?oc=5">December 2026 Visa Bulletin: Filing Dates Continue for Family- and Employment-Based Cases - New India Abroad</a></span>
+</div>
+<div class="item-meta">New India Abroad | 2027-01-01</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">27.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMigwFBVV95cUxPQUp4Y2tCaHpsU09IbzZzZnYwZGJRWEVBY0NUQVg3b3BFMHl2NlZ4dEFocmJCVjBRcHE3MTdNYjI3d3BXUGRJRF9JMDdqNXA2TWNmdmFQRGNzeE9Xa2VxMzgyRENlUTFDUGR2QjBSaE03eFhkbmdMRU5WMS1NLWxVY1FGWQ?oc=5">The Visa Bulletin for January 2027: Dates for Filing Chart and an Employer’s Immigration Action Plan - JD Supra</a></span>
+</div>
+<div class="item-meta">JD Supra | 2026-12-28</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">28.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMi7AFBVV95cUxPbjdoenBkYjh5NHllVnJpTl9FRFlQQmh3THNRTDAyU1hQU1A1cFNRSC1VTlM5MWwwUGtMb2pkTVBacVpHeWNSeWhrUEpKdDBpTkZlUGtrMnYyR2xRNWo2V2p3ZWcxU0FjZUYxb1haLWY4TlBmRjd4UGluYzFiczRTZlY5WHJxY3JjV055dzFoME16NVN4MTBpRVVTNkt1V05qcnhES3RfeUNGQjlPRGZnank3aHU4UjktU3VLWWNlaVIxX1dwQVhuU05iVDlrWEtfZldhX1phYW5Memw0MS1wSmMwUzBudUNfWVR1Qw?oc=5">February Visa Bulletin Update: USCIS To Honor Dates For Filing For Most Categories Next Month - Legal 500</a></span>
+</div>
+<div class="item-meta">Legal 500 | 2026-12-30</div>
+<div class="item-summary">February Visa Bulletin Update: USCIS To Honor Dates For Filing For Most Categories Next Month - Legal 500 (also reported by 1 other outlet)</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">29.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMikgFBVV95cUxNSG55SFNINnlJeVhqclNIVlNvTmI2d3IyRmhLQ3lDV2hLVDdyM19lVktFbWJBSXhhbnd5ZjVzM3AxUDdhRWQybDhTVGI4TFdtMUM3RHhrVEpSVldscVZUMm1JVFZ6QWd3TldpRWJRZnE3Z0R2eC1DSm5ieXozdUtFY2FfSW1nYUdPX0ViS1U0LXJvUQ?oc=5">January 2027 Visa Bulletin Moves EB-2 Nine Months, EB-3 China 17 - immigration-analytics.com</a></span>
+</div>
+<div class="item-meta">immigration-analytics.com | 2026-12-23</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">30.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVjY0ZU1VR3V6VjVWczFhbTdGSUlDOUwxQkl4Y1NxMkV2QzY3dGNHWkZidEVSMlFDRzRacVdDb1pGN1VwOGRnZS1OUDRBNE9yNWszanBKTVRabHdaaVlwOFNjRTVrZUJjNTdZdEJubW1SeEZia2VNbHNpdlFmbFJlTFVZMUlUMVF2QzRtMzRvWkJNNWNZUEM5TUpVY0YtS3FJU3c3TkVvb3UyVndjeFBsYmNYcjVhU2tHWjVkdi1WeUFKd3c?oc=5">December Visa Bulletin Shows Little Movement In EB Categories - Legal 500</a></span>
+</div>
+<div class="item-meta">Legal 500 | 2026-12-31</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">31.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMi1wFBVV95cUxQYnNpSXdSQ1ZXVE9LcWJsMDVIbW1nQVA4X3B4VzM3TWVzLUk3dUhBU3B4bE1kTDJWX0JNWVJjaGxscmVvZXBTTndoMUFnVXRleWpyX0xmWnlvSlNTd1VMRU9TdGxwVmhIWlZFU1BLWlJ4OGNJSmdxYkh6TlRxUTdhOHpPMGlMOHVkOFRFSS1KYWVJbE9VOWxabU9uZDVtV05SOU9MYS11ZExLUDRVcnA4Rk9kSVBBUVptTnV3U1VIa25oUkxvQ2lDVzZ2cWIxRi1lc3JMZXcyMA?oc=5">December 2026 Visa Bulletin: Dates Hold Steady as State Department Warns of Retrogression - Ogletree</a></span>
+</div>
+<div class="item-meta">Ogletree | 2026-12-01</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">32.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMi5AFBVV95cUxPams1NmdCaThkbmlBdW8tOVN5QVo4emJET0JvOGQyUzE3dVdaaVZaaHBHX0FjX0JqQ2dwd3RBanRaMGxndjJNM3ZjSEFQbWJDQ3ZNQzBLOU94TEpCc3J3bVBLNTZpSGdYREtla1ZBRVZSbHR2LTMzRzZGay1zcnloVTUwNUtWSlZnX1lwcVFWSk9kMTRHMi1Ja21idE1YTlFWZF96WE1JUjNvS3ZEUTVDVTNkVjlRQnI0amhZV2piT0dVVVRXazJDejdTeHdoZzQ5cUc5VlZyc3pxV1R3UmxXR3lLclQ?oc=5">January 2027 Visa Bulletin Update – USCIS to Honor Dates for Filing for Employment-Based Categories - Fragomen</a></span>
+</div>
+<div class="item-meta">Fragomen | 2026-12-23</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">33.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMihgFBVV95cUxPOHBBSzNyWW9WTDV6Vlo1aWY4R3JxLW5vTTZ2a0xxY1c2VHkzUDZtR3BFdy1oZGtUMVJER3NVU0UzMlB3UEdnOTJOOVRaUEd1ZkhMM3VMXzFfUW1BU3lGbGt4Y2hnaVI5cDdkMW56ak5tcVNKSEdUMnhWaFJiRWlGd1psdXNkdw?oc=5">December 2026 Visa Bulletin Released - JD Supra</a></span>
+</div>
+<div class="item-meta">JD Supra | 2026-12-14</div>
+<div class="item-summary">December 2026 Visa Bulletin Released - JD Supra (also reported by 1 other outlet)</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">34.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxQT0dsZHhWMnE5UzBuRHgtN081eENHT3JyN1IyYkVqNTdfbkNkMlk5cTVJYXA0UTRfX2lrNk5ZNHpzbDdUZzhpSVo3QjRvZlVmZ3AyN1VCQl9VcHF6eU8yUnlYYnZHZzUxQkxyRlJPc0NaVVRoOVB5dHVuQW5kdUY3bGlvWFFEbm1FOXhTcjhINDVveTN1TjJ1Wkx5MzNuWGJSYm51OWVBcEszWld1ZkM1WFZDQ01FSE5ZZ2xmWg?oc=5">July 2025 Visa Bulletin: Limited Advancement For India And China - Legal 500</a></span>
+</div>
+<div class="item-meta">Legal 500 | 2026-12-30</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">35.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxNRTU1NkhJTWdDWGRXYUNQcjFtcjhhYU40SDFZZVpUZjJJcDB0YzlEVnJqQzN5Wlk0aWNtZFJrczFVeDVEam1tdmcweWoxUzVuZ3QtWUVKVGdPVUthT0dya1g0VkpFM0xfUUFJZ3FzV3VrSzd4bzE2R3d4WFhXaE91MXVYcGw1bVpFaVRXaC0wYnZSbFYzQUJBdG1TWWdIbUtQTElCbko2MC0tNUVJSzFEWDdOVUh1WnRRWHc?oc=5">December 2021 Visa Bulletin Issued By State Department - Legal 500</a></span>
+</div>
+<div class="item-meta">Legal 500 | 2026-12-30</div>
+<div class="item-summary">December 2021 Visa Bulletin Issued By State Department - Legal 500 (also reported by 2 other outlets)</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">36.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMi1gJBVV95cUxQU1JzN1lMOWZqa0hfZXVBTzJpZFhXZ0pnUVFMZDB2R1BrdGNuRUdqUlhYVzhidzBPNE10MVdnaGYxc1ZIcGtPRE4ydlhYOV9iYjc1dS1mZFd4UFRFWGxaZEVoTHVweXdtMV9VWXV6VUI2NE5sTW9rYUZ3OTdfdEVtRE1DNlUtNXpZdFBnNGxoR1N5YURPeWloc1lWR25kZ0RPSjc1WUx5S3MtcExBY2RRMVpMbU9iT3RwdjRsTnhaRXRvWUdJWXNCeGlPZHhTNFd3c3FtX3V3X0pqSm9HUm1rY293VE12Z2RVTHJNaE16TVlYMkVwcEZhSlhOMGFKT0FuUUk1X0ZpeHFOZjk2YWVuU2pUU1h1blBYWTBrdVRKaXV4QUFudTIwT0RjMkFrbVA1aXRmLXVGZ1JhLS1hV0wwd2M4Y1NQTk12aW5oTXQ2c2huSUE3R1E?oc=5">United States: July 2024 Visa Bulletin – Retrogression In EB-3 Worldwide; Significant Advancement In EB-1 India And Modest Forward Movement In Most Other Categories - Legal 500</a></span>
+</div>
+<div class="item-meta">Legal 500 | 2026-12-22</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">37.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxQM2xSbjNZblpoVGhJbkgxWjBOTUw4QW9RbHo0R19oa0VGbkNFWmVuSFkwRzV5el9qSkMxRkZ0YklKRDlIbldxcjZsZ08wcUk3cVdMc1hDcmc5eEZ2MlRvVWwtUjFkZWxOMHlZSmtRQmhud1JkNEtyY3NSOXRHdVFYaTkxVUVEY1lXOGc5VnNrMFFUZ2NZTW85Q2NHUWZJZmdGS21UN0VyOFRXSFJtMWxSWUF5UVJlTkk?oc=5">Taking Inventory: Insights On The April Visa Bulletin - Legal 500</a></span>
+</div>
+<div class="item-meta">Legal 500 | 2026-12-22</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">38.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMiigFBVV95cUxQUlQwVENnWFZCa1o0aTRCZjdPcjJZSzNWTzRxY0FodHVZcENOdklTRDhqeHJWRFg3LU9iNGFUbmJzRXF1LXVuYkk0U3VkbVl5R0JtTk55cTMtZVNoeTRRWmpKZ2NOQ3k5SlJjaHdpNEtraVJHd0lfNVhJakZlWXBNUGkzSHNOeHhNSEHSAY8BQVVfeXFMTlpCTWc0bzB3NWJTYTUwT2NQUW1ySUZiVEZCVkVtaVQ4OEI5OUk3eVdfQ1pQTTJZT0hWS1NJM1d5eGluZzJhLS05MVdrUGpHSl85aHlFS3BVOEdaZTFoeGg3bnJkU1Zsc3hxRjd0RDV0SHZXNnhYSUE0cm5Qb2pYeW5fTHZ3ZWxmS3YwSnBVU00?oc=5">December 2026 Visa Bulletin – Lather, Rinse, Repeat - The National Law Review</a></span>
+</div>
+<div class="item-meta">The National Law Review | 2026-12-15</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">39.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMiqwJBVV95cUxQWXBVdEc3aWNqdTRZeDNENDBIY2VUQnZydDdxXzh1VVAzczcxSVlEaGlyalY3R2dIN3psS0ZLV3Q4TUU4STd6QVFuX2dTdnN0d29xUG1hai03cUhDcU9WdTcyZ1dYY2FLSy03UEZBUEZNYTFpU1h5SjhlSVo5UEFXdFdOakxqMHljV2pKcUpNQmF6VXV4QTRRNnpyTlIzWkl2UHhrQ1NscGMxcG9BczhicXR6X3RDR2ZIZ21EWVh0bE52dXlwTlFGRmFVQlhtS2hEM3NPVlRqbC1zNWxDNElUb1k1amxUOWl3Rk5CZ1lMbGlscjM5bWc2V2hlVFhUMThCbV9fcXpnbWFQWVNLaWtIWnNrcE43bEdsb2d2dmpnZElDZG1HSDZSXy1aNA?oc=5">October 2019 Visa Bulletin: EB-2 China Retrogresses, EB-2 And EB-3 Become Current For Most Countries; USCIS To Honor Filing Eligibility Dates - Legal 500</a></span>
+</div>
+<div class="item-meta">Legal 500 | 2026-12-18</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">40.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMiygFBVV95cUxPMjY1V25ReUsyeTRNSEx2WUhrR0htUHRXRXhDdkZDYVVwRjhIaGRnMGlSZTJRRkpwT2Y4VzRoeXdqdURGdEpKNHJFaTlwR1lrYURYbVZMTnlUTHFPS05MTF9BZ1Ytc0wxOUotcFFBam50TDBVaGItYzJZSnBaQUlLaExmbmhYNVJDN3l6cDVHNXRSQVZBUC1FZDBmckpBdjBJUlFmZ2xWR2sxdEl6eHlQc1pzbzJGMWFNclNiOVdMR3hlWllObGhKM3dB?oc=5">United States | December 2026 Visa Bulletin: No change in Dates for Filing across EB categories - BAL Immigration Law</a></span>
+</div>
+<div class="item-meta">BAL Immigration Law | 2026-11-30</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">41.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxNa3VnYWZRTGUwVkNtNnlIN0lpQUFpOW56UXhVYjhick1sSENpTjh2RlNXUFdWQkplNnRtV202N09jRHlCYnNxTE5sNWFBZjNNTjNfcU1Qb3g3RHNod19DUW9JaUJGUmUwcXE5M25xVzdrUGIydHdCYWkyTU5fN216WW1raWJPWXEyb3RoODJpNzdYZzU4UHN5TDVXNlh6NC0zQmg5ZlEzRWNRUGdPRHFkM1dxc0dQZTlPTkV3?oc=5">Department Of State Releases January 2013 Visa Bulletin - Legal 500</a></span>
+</div>
+<div class="item-meta">Legal 500 | 2026-12-22</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">42.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxOSWREb1U0cFo4Sm1paThGUjJBdHlVV0d4VG1ZZ3AxbW5Qd0Q0X01LRFNrV2lyckp6RHF2MmJUUGJOTU9rMUkzY295WWpyYVdoeWl4eE03cEhRVi1RRm56b1VGT0V4V2hvempFOVF5QklPYWZrMjRYakY0MHRMc2N1RGJVZEJpTGwzOEdZODZ3bEJramNiQ2FodnFjcHhlLXgzSDRlTURLX0llcmoxVExhVVFQMlk0NUJXZktUZ0lB?oc=5">Department Of State Releases September 2014 Visa Bulletin - Legal 500</a></span>
+</div>
+<div class="item-meta">Legal 500 | 2026-12-22</div>
+<div class="item-summary">Department Of State Releases September 2014 Visa Bulletin - Legal 500 (also reported by 6 other outlets)</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">43.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxOTi1SbTFKalMzajhWSmFGR290bmFtazk1NFFaZi1pckFWa1BjZHJicnBxeFFnV2NrR2pVQ3IyRmUwYnZrVC1NRTN6bnJOZVR4S00tRTZkOE1xdUpBbHRpcUJYODg1M3FSZlZQNHhpZ3cyRS1xdVZyRVVjY3NkenJrYnBxcjZpYTZ4Z2pNeFlNcnFQdlFTdjlaNVdaSEFEbnF0bnNPeUtGVmVKTlRpQlNucDYyVTBZTUNSaXc?oc=5">Department Of State Releases August 2016 Visa Bulletin - Legal 500</a></span>
+</div>
+<div class="item-meta">Legal 500 | 2026-12-22</div>
+<div class="item-summary">Department Of State Releases August 2016 Visa Bulletin - Legal 500 (also reported by 2 other outlets)</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">44.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMXNVM2QzYUxxNWVzR3BUQllFSzlUSDZ3YV9yWERHcWZHelZzd1FwX216b1k2emVTcENiQ3JXcUtiVUdiNmotN05CMi1MUVFpQi11S2VVRldMUW03bHZzLTJ6azM5X0UzblZoanBPZTN4X0hVdTNJSF9YV1J6R0RETFBsSk5hSEtzVm42QXJxSmZmMl9UMVZGUE1IZDc3UWs2YlhNaFVocExaYml2TUg1VWlZUm5TUUhjYzFhMXBGMDE4UmVyNXU4b0FjTDhEc05aaFHSAdcBQVVfeXFMTllVdERGbG5mX1hHaTlGTENjMHBZbWpDblhBWmNIdlZ2MHNLby1Bemc5UFlTd0dJOFNjUGJOQVBINzNORlBuSWxRWUtQd0NfM21zeWVLaVV4eFZiOXJRTllhZmdTNnVPVU1TV21iVTBKYzQ0ZkZCOVpmZ2U0N1lXUXYxOThGbXRpVGlha1Q1ZnhkMGZkckZ6OHJLWkdlTW5RQmpndTN3cFdfcVBrbExjRkwyanlvaDZhdy0tNnhFOUZVUnBpb0xYVEFoRV85Y29PeEJQZEZnVGM?oc=5">US Visa Bulletin: Indian EB-5 green card filing date advances by a year - Business Standard</a></span>
+</div>
+<div class="item-meta">Business Standard | 2026-12-29</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">45.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxONGpFT1IwbHp4SWFhbVpYSTdUX01SSFpGNzJvYWJmRVozX1FoQXZaMmJmYkk3MFduWU80RDM0V1VBSXJRdE1BbXNEMDBobzl6eFY4WFNzMGM1aUhlLU8wSjZjNmlTUVp3akY3VmlFRHVQaVNNMXRNZFBCNHphenB1U1NhXzhMODl3ajVMM3RmcV9aeWJrMk9VS0s3T0lnUl9DV1hlb3BuOHA1dDJmLXJzNVpBTjBOWDdDWUJV?oc=5">Department Of State Releases October 2016 Visa Bulletin - Legal 500</a></span>
+</div>
+<div class="item-meta">Legal 500 | 2026-12-17</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">46.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMi5wFBVV95cUxPSGdLTEJXcFdEREJIQUpwTWRHOEQ3R08tclIwc2g3VE9zb0xFZnlSdmExc3J4MEc3eVdCWFRySmROV1lONzlVTDNQY2w0aFpyekt6YmZPWDU2c2xXejFvbmlFOUlRUnNZRVFxcDh0dEdxejA5eEgtZkwwZ0hYOFZ3cTVBYmFqNnNiYnJBdWx6VVAtcnlxcW9BeURvMXdpNGJrUUVfcXJTVGNRLXJUdWQtenFldkl0ZlMxdS1ubGtSZ0ZnN3Fra25mSVVtQ1VxbG0tNjI4MWpzd0JodllYZDFQMW5zQ3JZeGM?oc=5">Advancement In EB-2 And EB-3 Dates For China And India – June 2015 Visa Bulletin - Legal 500</a></span>
+</div>
+<div class="item-meta">Legal 500 | 2026-12-16</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">47.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMipAJBVV95cUxQUC1zSzRGblg4azVDbXR5bG1Gam9MdUh3WnRXM0VEajNHVUhLMDJVUVNoSGk3RU1pSHpTM2dVRXQyeFdhNjM4Uk5TZEh4c1FkMXhaZzZoMFJjVzRMWHhGOUJrODVJSk40dk8zSzA5eVFLTFBxbmdudUxzOXVwMEdEN0hwR2hfTzRhSmd4ZU1mSXYxekpMRnhHUEZMN25ISDVUS3pHLVJxX3dDNkdLcFo5WlRrTFMyU0s3OHlFWEdxUGUzeFFxRXNMejZjV0QzUkozS3g4dXY0eUJOb1k0VGhnX0FidlFvaG5WR0R3OGtUcVpHdU1aZlVhUDhONGEzSE14d2RNUDF5YmxraXJNazExZi1iU1hhNEIwQ05oRWwxRkJyV3ZK?oc=5">December 2026 Visa Bulletin – Cut-Off Dates Unchanged for Most Countries; USCIS to Honor Dates for Filing for Employment-Based Preference Categories - Fragomen</a></span>
+</div>
+<div class="item-meta">Fragomen | 2026-11-30</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">48.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxOYzdfd1hCclV0NEtfQ1dhcmF4bVBncF9fd3Q2MjM1UW9wMkVFMTM0NVdiRFA3d2NlQ0IwQ3pFSnBQcnJTRWJEdHJsbVdacEZzQ3VFVWpBQmxrNlhGOVB6M192ODVNX0hSUXFXVVNFcGxaSlJLa3ZuRm9wQVBHbzRUYmgyTjN4UWtLeVFWRlgyQWw5UFA1MGZmdVBHX3NncXFxNzJnemtpYkpTZ2pIam5LRGQ5YU0?oc=5">EB-5 Reserved Categories Remain Current: December Visa Bulletin Keeps Concurrent Filing Open - WR Immigration</a></span>
+</div>
+<div class="item-meta">WR Immigration | 2026-11-29</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">49.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxOQTVQekliUUY5UWlERmNhMWFzM2J2MUxCbFljTG90bzN2R1FyNm1XWGE2eVBocXB5X0lsNzQtRlQtNm1ORThiVEdTSjJ4UWstcUdDMVRheE9WN0hHVnE5LVlYTThDTEhyVVc2cEdrNkNWa0o2eFNTQkFDaXo2bVA4cDdTbVNQRmdxTjN3UXJ4RlI1OGQ0SXZaZVJxZ01BaWttQXE1MGNMMF9aQWcwM21ncHJ3SnVSR2hHdkE?oc=5">Visa Bulletin: What Changed For You This Month (Incl. F2A) - Legal 500</a></span>
+</div>
+<div class="item-meta">Legal 500 | 2026-12-04</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">50.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxNNUR4V3U2eUFueWk4NlFod1JpeUlCSFhkb2VrR2ZaczdDcldOZHJKdjRaVjNWVDZxcE14ZEwtck9QT3QxSUJFQjFKck1NOEwtRGpoMEIwbXVPR2dJTWZnTEZhTGNKTnVmdXRFSTU0S3gybVFXeEhjRVF3c0JaSmwyeExpVDVlQlRORkxZN0FXUW50bzBNWmlycl82ZjV3RzZM?oc=5">Green card relief for Indians as US advances dates in visa bulletin - The Siasat Daily</a></span>
+</div>
+<div class="item-meta">The Siasat Daily | 2026-12-27</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">51.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMi6wFBVV95cUxNbG9lV0pkV1N1MVhJTlVyMFgzUVdVVUxld0dKdDFkdFlBQUF3ZXZFWmlzMGwzOEl4MHBPaFNiWTdaTmlCTW9VRV80bWdxTmpqS195SGEwUDZwN0ppUC1uWkJiQUJOS0V6WFRKcDV5TVpodEZoOU9XWWtfc002ZjFTZHNhUVIxbFZlZHFpOGstUk1sa3d3YkVPb1pJZ3Y0c181VXVvbjJpLXEyVXJ5bExmQ1pycEtSTFlJQ2pCT3RtbW12WUFEYTJqdkotMWViSzR1MFpIUlRELW9oSUE5MjNoNkRaWUUtV0t5UGg00gHwAUFVX3lxTFBUbVB3elhHc1pqMFp1eU5ndldveFc0dHplZkp2UGQyc0VNemRUN2RvWmN0b2F2WFExNzVEanZiaHllY29DV2JGeVluWU9OYjdMNHFxTm5kV2VLR3ZUX2MwbEY3T28yODNsLTVISFl0X1NGOEFmbmxkVnBrS00zbXdveWVfMGFmdXlialIzamJxMDM3UnZpXzUta0tOYy1HVnl5eWJmcGFYRWFCYVJJaUZCWllvX3NMZ0xOX2NHRndGNEZyYkpSVmloekJtX2g0LW45ZFlESzFfcWdiUThpcmg2ZW04Z3BTQVYxZEZpa0p0bQ?oc=5">US Advances India Green Card Dates in January 2027 Visa Bulletin EB-5 Filing Jumps a Year - Deccan Chronicle</a></span>
+</div>
+<div class="item-meta">Deccan Chronicle | 2026-12-26</div>
+<div class="item-summary">US Advances India Green Card Dates in January 2027 Visa Bulletin EB-5 Filing Jumps a Year - Deccan Chronicle (also reported by 1 other outlet)</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">52.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdHppemhDVzZ5RkhBZ1h5d1hzN2dDTWRWejlYYkxMaDN1dkdsM3lpVXByaXgyN01ZYWVnVUFiNHQzNmRqYzlYTktkN2ZnYmY1cGZKbEhKVDN6TWVJNFpFaEEzVlFYbmR3UXppTzJLY04tX2RibThLSjNsSnJwZExOZlAwRDRndjI2dlFvVndZTlpONFp2RGNyM3BERDY1NExKSUFZNXNKS3NzZ3JWX2J2dnJtdF9RT216c3VDN3pGNlI5cUdSa256SFpYWkQxOGpDcFl0ZDZUWFRZbHfSAeIBQVVfeXFMTnZwd0FrcEdjVjJ1eG9ka0tOcGFxenRndHVSVGg0X0tkUFlzNGdBcUNHV2hUTEk1QmJ6OUFnRHJHMld2MkpBS2J3SGI2OWRzbi1tOE1RWjBMYUF6M1dpOHpjcDlxYnRvTXRpdjZfeUJOZ1FvbjR3aDRTZFFxLXRJYkFuel94SEZoNWxwYmZkTS1HMWFvN3ZNRS1OYVVnLWRnWDZQVzUxTTZ2b2p2eDJaRVIwaGFPVkhDajlHREIzajJQUUE4S1pqa2taYk1oVjFyZG9Hc29sOU16VU9xQ2dSZEEwdw?oc=5">7 major changes in January 2027 Visa Bulletin applicants should know - The Financial Express</a></span>
+</div>
+<div class="item-meta">The Financial Express | 2026-12-25</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">53.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxNamdGc2dzc05yZWJveDhkUm84MVFicTdDcjV5andta3ZtVmFBc2ZNVVlheU53Z3FYbk9lQ0V6Y1FZMm9MN1hLMHlycXVqblpGZmQwUTZ0WWNUcXdtempBM2lFUFl4a1hNLWtSWlg2Zlg1ek5Qc0tNY3JsM3kzRmxZWTQ2Ni1PM0hfb3EtVS1CUmRPLWdtY1RUaWpIYlFvUTctQXBSNlZOTHhoVVZQLWdGOA?oc=5">Rapid-Fire Wednesdays Podcast | December Visa Bulletin, Lebanon TPS &amp; Student Worksite Visits - WR Immigration</a></span>
+</div>
+<div class="item-meta">WR Immigration | 2026-12-09</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">54.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMijgFBVV95cUxOVXpsVUFpY3RSZVhjZW80SEdRSmNDR3BHS09uVnNjRUM0aGl3alJDSW0wS0pNNnd5VnF4QXFWY2kwbVhNN09jb213aEhPME1iYlNLUVQtYmdCRUt0VU5PelZmRUtLcG5PUWRGVS1XVHpKVVBkZWRXWTU2MTROcmdNY0NJQWV1S2ZZT1p2dFR3?oc=5">The Visa Bulletin sets when green card applicants can file - qz.com</a></span>
+</div>
+<div class="item-meta">qz.com | 2026-12-23</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">55.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMi8wFBVV95cUxPUGZQbGlkREUyaFBPalU2MDlLdHFLOGp3N1RGWWt1dU5IV3JOUG1FcTVBbE1taVpocS0tVUo3N3FzWkl3LUN6MmJCdVJiQl93MTVUMnNGNEc3Vzhwc1pWWjljWkpSUmplU1Q4ZlZ6cG43Z3JzSV9PVkVUVjQ1djBuMHpybGFBUkV3TTlCUFFtTnhFcHJ0bVR2U1Zra0lKbTZqR3BaVzctY0lpWjM0eVFaRWoyY2hDcURxaENJQVZLSEpWRnFvWWNaMnBFLVRyZkhrS2trb25VMGdJWUdVVnZzQ1p5OGhOdjQ5UGlqcldraE41c1k?oc=5">Visa Office Predicts Significant Movement For EB-2 India &amp; China; But EB-3 India Stuck In Neutral - Legal 500</a></span>
+</div>
+<div class="item-meta">Legal 500 | 2026-12-31</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">56.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWjdGTFl6ZE5VamxmV3UtMDZsOHpHZUlVa1FfajJIX3FyR083V0ItZTNPd0ZrVnJ0ZFFkcENPS0hLM1c1WElkMEZJSWF5WVdvenZPcDY2UUVQbEZTeVZYY3psZHBRZmJaMlFueHdYd2FpQWZzWk1Ua0xSSDdUajJPQURLQTdlM3RmZ1dN?oc=5">US green card cutoff dates for Indian workers hold in December - PRESS Insider</a></span>
+</div>
+<div class="item-meta">PRESS Insider | 2026-12-03</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">57.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMi1gFBVV95cUxPOW5aMDQ4S1dmeUdrN3htcmhhU3h3YklPQ3JCRUN5U0FuM1JxNTVBTDllejdaeEdCSzhnemppTFAyNlIwSXJqQXNKcUZpZGp1SzdHdkJvVXZqc2NLaDZ5RkpvYkVXWFZPMDZRQW1lT3dYX1F0UTB4eUFGek93YXlhVFM0UHFWdC1JeUFyRnEwVjNQUG5iQ0dDY1dHU0Z6Q1BFZmVjOW9qdTNETnR1SDEyemRfaC1yV1ByY3dvVG5qVVpDR0J2cjQ3SkxaTDM4TG1nQVA4aEp30gHbAUFVX3lxTFBPazNjYVRCWEdiaDdrNzlJS0JQekIyc2tRZ0pVd09SM3NYQW5UaU90NlhCOXY5aG1uYW1NdFc2eEZsOE5ST1ROSHJ3MHhEUXMzZG83aW5TUTZZcnFhZ21zblZLSnpDT1NEc2ZqU3JIa0Y4RXpmRHVkUy14R19xMVNRa2praF9mczJJSUl4LXFfQ0ZNVmtDVVVlREhoZFdxYzdibmYzVjJiTUc2T1JoeTNXQVdvUktsc0VnUkZQZktuV1BlLTZlYjEtODhVbEd3UXlhYU80UkZFSXdYcw?oc=5">EB-2 vs EB-3: Why Indian professionals face different US green card wait times - Business Today</a></span>
+</div>
+<div class="item-meta">Business Today | 2026-11-28</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">58.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMinAFBVV95cUxNNkNUVjJVYUVIZUx5dWsySjBTcTFHWE5lQ0hVNlFWNXExektuYW5BOHdReVNNdmdiVTVUdk5TUVc4emxCQi1WeFdPVWRiX1djWHJPcmd0Z0lpb282N1A1S1hxUnVsaUgtY3p1NlZuVXFYbHJXUHN3M3h6QVl1OHBNRzBBZXZhNlRFUmQ2SmcyMzFjZzdkRnFySXJZUjM?oc=5">Green Card Update Brings Gains for Applicants in January: List of Changes - Newsweek</a></span>
+</div>
+<div class="item-meta">Newsweek | 2026-12-23</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">59.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMiwgFBVV95cUxNckRXQmRSaFJEdE8xRklyM3FFZndrNEFDUlhpWlgzWFhmcnhaMHNFUlBwc1FpQVdVOVF2WVpmR3FvM0IweVBQOEhZWlk5Nzdld01mYjlHa0htZ3JyTXpKMTZpM1NCQUY1VUI5UVNnQWlacUp3VmNfaWdEUXZGODNfSGM3YjhMbWZmdXZZNUUwQklXc1hGdlJxb09mVkhUQUNzTzNFa1Q4Mm1obmtyZlhKTGJaUFNrSFh3c2c4d3dsc0hXQQ?oc=5">Green card applicants could move forward as January brings major visa date advances - El Cronista</a></span>
+</div>
+<div class="item-meta">El Cronista | 2026-12-25</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">60.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMi7wFBVV95cUxNbktKNWFTQ0JxRGlZbGFkVTY0YzR0ZVZkR0otbU9nZVNveVVDYVJOLVpuY08tNm9YT0w4a0RUT05ha1FOLVZZVHhJWnE1el9sdm1aR2NEODNCa3YtTGt5SDJtem9qOGpTRktheEJhU3BKZC10Rm14WE1FbG5tenc3d1VHNm5rSW9zS3dCbTZ5ZmRjT1o3cHhFbERBV1RDVEk1dTBaZEJMN1NIaGFoTVJsRUpScmpmbFdSS25PUmc4M2xnWVVUS2daci1VZjFmbEdZTEtVZlUxLS05Y3RiOTNaTWlwWEQ4a0RTOVRkTzNpNNIB9AFBVV95cUxPelVWOXVTbHlCUGh1LWFIbHdNYW1seTMyNjlUbG43SE56NFpYTXJaMXM4bDFxZlhrenktTFFtRm81YmswV3RmMEQtT2RXREN1dzlobGlBS1ZTdmRvZUJtNXNjSWpJQm5iWVhiOTFtWVJPeVdmU0RRdlpMUzg4bzZNM1pEQURITnJaXzA4anZlVkJyUndkMGkzcTAzZ0JDbXVTekxYclVwYWZWdXprN2xIOHhTYTZXTFBhV1p1TEJkbVlWOGNGWl9aS0JXeE9fZTVHajlHeHRkMjR0UzdQMzFKdUhtRUdvZDc1SjZGVkwzX250Q2dT?oc=5">US green card update: New cutoff dates announced for India, China and other countries | Hindustan Times - Hindustan Times</a></span>
+</div>
+<div class="item-meta">Hindustan Times | 2026-12-23</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">61.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMieEFVX3lxTE1MRlpvMnFsMFp6NW9qNllmVWZQQllLSHU0bXplNDAtbDNSU3V5alMxUlEtbmlUNUdhM1Via0J5cWR6dDZjTFM3QTNTSXU2OWlvQ2lORGp2aUF0R1hIcmZSTndNaHI1TENvSG1rRC1pckpTVFBVcWpLYQ?oc=5">Upcoming Green Card Changes 2027: What Starts January 1 and Who Is Affected - Diplomacy and Law</a></span>
+</div>
+<div class="item-meta">Diplomacy and Law | 2026-12-31</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">62.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMi_wFBVV95cUxQZE1fd3hzdmpUZG1mV2RuSGlGMDk3WmtDVTd0RnBmWVBvWUJ3WERoVHNVNTF6SzRiUU5Rc09Xdk9xdzNHUFhNY2NQeVdjR0F4YVoza3NGekZrcGR4c0NZLUNmQzdxNVhxRGFhRTlGZ2xkcHBGU3p0RVF2V0pYTmFuR3ViYmxxb0hpNU5VcUxKX2tSYXhNc3BoWHhGdVJCb3pGMkZTVnExdFlyV2U0U3ZtU21TU1l5RElwaEtwai10TVgwTzZ0WG1xYkU3YnVIcGljNnZfWVdBRjk3SlB1X2JKTnVnWjBRdEx0S1Z3Q0tXZ2JmS21wZlhuNlpmZnA1Y1XSAYQCQVVfeXFMTi1oZTZBaURhODdsVEtOalVySmtYVHJ1ZTc0a1UyS0lGZ1dIcklGSmduOGljWlFBSkl0N3VKV296UGhLZEt3cEloc0cwUXFCdUJSZTgycGZ3a3MzS2hMVS12VDlMRmh4bTA3Y3FBYno1ZUV2aF84UjVkZzFnNVZSOXk3RU5Od1hfaUx3VVI1ZFl2R1lONTFKVmtaZ0oxXzZnZzBvQWlxalRBbTN3Q21xYXd1bFZxUFl6RC1hMlVXU1JVLVh2d2NrT2R3MUNjeDZXdnRSZlI0UkNuVkE0TUstZGdvZk5sN2tob2lvamhiNG1namczR2lQc0ZrSW9GbEdfeEtXNWk?oc=5">US immigration rules from January 2027: Higher Green Card investment, social media checks &amp; new forms among key changes - Livemint</a></span>
+</div>
+<div class="item-meta">Livemint | 2027-01-01</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">63.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMinAFBVV95cUxNUVJOSnVnVWV0d3dIUm9USUhvTHRPUldaQlRlbDBVX2p0M2FUX0djdjhmNE1hQVV4Vk0zdHpMUnQ2Mkw1TGVKWEZzR3VyOXNsZmFFNmhxaHEyT0dDWFZkTXZOSGthZXdKWHk1RFBsZUkzZC1QY2tYVFpEY0dWZWEyazdzR0VoTk1aTmd3RERZUFhuMXg4MFphbVFucTk?oc=5">Policy Backgrounder: Green Card Reform—Talent at Stake - The Conference Board</a></span>
+</div>
+<div class="item-meta">The Conference Board | 2026-12-07</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">64.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMikAFBVV95cUxNT2o1NkNMVlpaUmZtM2xDLWJ6X2FtLTZ2bFZlUHFjbWY5b094Q0d0RlVGV093ZUZZN2xRVEZYejhxYUFJRlBuZHZyeUsxbmhEb3MxX21Tc3ZfTTRxSzk0ZkJlVTVTS0l5MENEd2JDbVB1SUdpWEFmcmtBNjllaFl3Z3NjdVZIQW1MdWduQkF5SDI?oc=5">Green Card Holder of 47 Years Wins Bond Hearing After JFK Detention - immigration-analytics.com</a></span>
+</div>
+<div class="item-meta">immigration-analytics.com | 2026-12-31</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">65.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMigwFBVV95cUxOWUhlMUo0bDk4U29PaFVLUWZOZFd2X1p2THVxWkQ5d0gxVlR5OWJqa09peEIxMko2UFAtZjBkNlNXbk9oazlYZGJ1dExVWEZ1VTVjdDgxa2F1MUtJZUU2cGRpNFJhdmZKYTZVdDFtZERHMlBicXJsRU1nTjNZYjM4T3dLbw?oc=5">Green Card Update: Major Changes Coming in 2027 - Newsweek</a></span>
+</div>
+<div class="item-meta">Newsweek | 2026-12-31</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">66.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMikgFBVV95cUxNaVUtS29XcVlCc3VwSGpYTGQwaUVRVHBJcUxjbHZNckJDa0RSdXNHWVY2bFZ6MDZQbmZsQi1jaXVZX1dyTXZKVEo4TXRRVHpCNUZiZU5SX19fc3J6aXJFSkVfMHJDN1ZweGFSQVF5ZEh1a01QUmhtVm1WSFliRENFQlc4cXZTWExicTZrMDVtdkNpZw?oc=5">Green Card Interview Arrest: Haitian Couple Held in Separate States - immigration-analytics.com</a></span>
+</div>
+<div class="item-meta">immigration-analytics.com | 2026-12-30</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">67.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUWJ4U2N0SV9aN0xMNG4tOENHbTZRZVZROW1WMTBqQ3lfODc0elVad19IS0stS19SOGQwVmRmWEtSV0tsZVVCU2M3TU5lSEN2Zi03b0xlNTc4dTEybnB3SDY5UDZsMTh2YnUwak15NTNHUVppNExNcllhMkM3MlF5bU1xY2wtWG04ZDI1bmhXU0YwNWZMaU9uQXYwWGpmMUtBUkcyNXhxRkhON292bXJjMklJMXYwR092YjdtTUgtRzNsR1JsTEtfdndidXFKZUVD?oc=5">US Green Card: Ghanaians in America get earlier filing dates for January 2027 - GhanaWeb</a></span>
+</div>
+<div class="item-meta">GhanaWeb | 2026-12-31</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">68.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdU9IMHk5ME9MMmNnZGk4czdsNjNzcjlkcldiRGZmTUl1STJMd2ZLUkZ3UnU5ZER6UkNqa3M2U1FzQlFqbGVlS2lrYVUxMW9weEw0MEFDQmQ4d0M5Yl9Vcm5rRm5PRHFqVUpwYXV0QmJnWDI5NmRZU1MySU9LWlZMamZrZkllNzNqQU8yN29DWnNGdy1vUVl2UjJ2WDU2Xy15UjgzYU5JUUdETms?oc=5">US Announces Filing Chart Rules for Foreigners Seeking Green Cards Through Family and Jobs - Yen News</a></span>
+</div>
+<div class="item-meta">Yen News | 2026-12-31</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">69.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxPaGVuLVZ5YVk1QU02dU9taGFWYjRyajNaMUN4LUJjRGgycXVVMFB5VVIwUllKakE1dDFNdWwyRGluUmI2eGFzblRWMUlFdXRDWG4xa0RJdGMzaXlRMy1KWUJObTJzdVFTeGVzYWpYd1hpSGdyZVU3ZVY0WWROWmF5REY0TnRLazhUTjg3dnB6ak5ZN0NoSzZ5QW5FaDBJZVVxREQzVFJ6Nl80U3ZRSXpGZWVPeHB4OWk4NFRZRQ?oc=5">US green card holders, investors face new immigration requirements in January - The Kenyan Diaspora Media</a></span>
+</div>
+<div class="item-meta">The Kenyan Diaspora Media | 2026-12-28</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">70.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVFVSVVJFb3l0eGFoNVhMVFRTQ20wend4akRBejJyOXRsSFlWYWFSa0JnUEtMOXUxLXl6N3NxaU5NRzgwQmFrX1VyUTVBYW51aXRZeEszSzZRWXJGMWd1LW9BV2VER21pc2psUG56ZVFGeG1VYTMtcUZaYmRhNmw3RzFPN3BWRkhvRngzckJpenJUTTAwUk5USDUxWTJHLXYtMFB1T1hVZDVCUG80VjhrUFFsbVRlUzF0S3lJ?oc=5">Employer Immigration Update: Sponsor Compliance — Layoff Scrutiny, PERM, and Status Rules - Snell &amp; Wilmer</a></span>
+</div>
+<div class="item-meta">Snell &amp; Wilmer | 2026-12-04</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">71.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxOU1NLOERxRDBmeG5OTUt2OTlrODJTejIyVlNtUFYzOC0xMmF3ekVVT00yQ3lIVmJXYzlqbWc1RzEzbzEzelNCdmpCU1d3bWJtSlRVMUUtejIwbThCdUhObHdIWHZZTWtNNDN4ZDdaSTEyOUotM2s2Sk8wazA0VHM1WGlfeWh6dFllT2xOcFRycUlja1ctQzdMOGNNbHJDOHhBdExiMS1hdi1GS0RLQnRVZGdVdHhsS0U?oc=5">Forbes: Immigration Rule Aims To Block Many High-Skilled Green Card Applicants - Fragomen</a></span>
+</div>
+<div class="item-meta">Fragomen | 2026-11-18</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">72.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxNTi1JS2YzNzRFQXNBaG9EYVlVampFMW9nbGVySFhpNW1qOWhzLTk2aVRjYjBKQm1VYmhmMDhYVlJYZ19oenFVUmFUc1JmcjM5dDVyeGctU3lBLVdBdndOZENSSkIwNWlDV3JBVS1uRk5NRGZaUXU2RjhvaHVRMjlrSm5USmhjRkJ1anlLX0dvdlBiTHpjLXZ5WXZwS2JveVNvandXcFVnNzNTbFVRdWpHSE9ETmQtLUN5N0E?oc=5">The Dignity Act Explained: What It Means for Employment-Based Immigrants and Their Families - Reddy Neumann Brown PC</a></span>
+</div>
+<div class="item-meta">Reddy Neumann Brown PC | 2026-12-01</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">73.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMikgFBVV95cUxNRlByclVRelVKSFBkSFYwcl9ZdzRYVW82MXFqUGhULUZVWnk0SEhSc1ZoVjBiS21FQzN1d25SLTFKcVBHeUJOMVNkMmdvOG1WcFhZekFpaURuQjFITEVRR1pxVzJWaDgtMXEwQVVhcFlCcGpXLVpwY2ZhbjNnZ3pYYnlMcXN0RndfSFVZLWVoZ3IyZw?oc=5">Green Card Not Delivered: USCIS Spells Out Who Pays for a New One - immigration-analytics.com</a></span>
+</div>
+<div class="item-meta">immigration-analytics.com | 2026-12-09</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">74.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxQVkJnUVdtZ1p3SjlxZVE2XzFDbE9BY09PVVZ5YnNyM0JWb2pCOGJMcjdDQ0x3bGFWeXBjeGtlNzhFLUhKQjlmTWp2SlJ1MnVsQ3dJcEN5cjJheFpJRWNyb1ZEd2xLRUZYaVd0OU1EZ295MHNNMklwTU1xaHV1RGVRTkVBT2JRRkd6c1ktUlZmenpRMlpaY2EybWpvRFZFYzNydThIdkJ2YnRySVNf?oc=5">Green Card Update Shows Applicants With Biggest Gains: Full List of Changes - Newsweek</a></span>
+</div>
+<div class="item-meta">Newsweek | 2026-11-29</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">75.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE04NExvS2t4UnZkTEpIMm5hbHVkeFRuNjFMdUZ2T0hISklVaGJtdTlXZFZPUnlCMmdyRGZHZlBtczB4Wkh6eE00VXpIU2RfVThrNGFQRUpsWExQYjlUY1RDOXpOYll1bXdKY05HN2VSa0g2MHZrSHc?oc=5">Nurse Green Card Fast Track Would End Under Labor Department Proposal - Nurse.org</a></span>
+</div>
+<div class="item-meta">Nurse.org | 2026-11-21</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">76.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxON2kyNnBzUkRBRkl2ODRlZEpWVzhaR1UwdFkzT3ZLUl85WHQyRTZwWHJ2Tml4U1hFak8tRFJNa2lOYUpuNDdsOFJsNVNFWUplMzRTWWtTcWJ4TGduUk44ejBXYXY1TGF0U2c4SklyRVZkc0pqaHJoZk5sZFM3UTdUOWgtVTJKX1hfR2g5RlpleDdHYm1rNEIyUHZzMDBSWDRqdkdEZEk3Z0c0R2dWS2g4?oc=5">2027 Visa: US sets new green card dates for Kenyans seeking to move to America - People Daily</a></span>
+</div>
+<div class="item-meta">People Daily | 2026-12-23</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">77.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMid0FVX3lxTFBkNEFQQzlnSVZOZVVsbmoyc20yajgxVnhfTkFCWlJXUTZZTU5ab3VuR2NrenFJcW01QVMwOE12RzdpMW5FSHRvckNwSl80RWtja25OYjZTUWZtakt1WDVGWks2STV4dElFYnNBdVRJdHF0dHFnOWhN?oc=5">Form I-140 Explained: Who Files, Costs &amp; Timeline - Boundless Immigration</a></span>
+</div>
+<div class="item-meta">Boundless Immigration | 2026-11-30</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">78.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMinAFBVV95cUxPdVNIYlBqMS1Hb0FFVTAzSUtYZTkwMzV2Mk8wdURZQnotUWowejVxQllyRzhLblhvbXgxaWpxbTNpY2hHZWF4dFlTS3daMnNIbmxoSWZQcWVXdnZfWFVodUZ2QWdkMWZZQXNrT0lfNVV0UVRoXzVoTC1HSUxYYnYwMXJpMEphQWhFSV8xRjNKSk1qMnNVV2FKYlFUZVQ?oc=5">Indian professionals gain ground as US moves green card cut-off dates - Telangana Today</a></span>
+</div>
+<div class="item-meta">Telangana Today | 2026-12-24</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">79.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMiygJBVV95cUxNREVtTU45YURaSENJWi1ZZjZmbzhrUFhVdTk2YWtrVEhIY3EtUmR5dm8xblNjc3AycEZWZHAzOHBRNU9FbW5ScWwwenZTaWY4c0ZUaUZRUjBadEtkeExtaUJqdXUwQzU2LVJVTF85NDlTUU9seWUyX25JWUFOdHU2S25BN29ZOFBfZWtNNkVidVJmVHlUUk5mZE4tNWJOMWZVM2RjLWdVcW5KOXRycE1weVIzRzZETWROWl9BNFA4RlpPT1paaFJoMk1tSzd2dTB2cXlfMnNTRlpoUzdlNF93YmxlQUl0V2xGT1FFZTA2ZjdfZXNPbnpLS25NQU92T2VKZHE5YkFfV0JDdHlwdkNFVmttbzdTdEZkYm1hWGZUN3dRRzJKTUktQ05sblZQTFluekJlSXlnYVJGMU5TQm1XcE9aUnY3eS1vLUE?oc=5">Immigrant Visa Processing Changes – EB2 India Moves Forward; EB2 &amp; EB3 China Stays The Same – Visa Office On Priority Dates, Demand, And Predictions - Legal 500</a></span>
+</div>
+<div class="item-meta">Legal 500 | 2026-12-30</div>
+<div class="item-summary">Immigrant Visa Processing Changes – EB2 India Moves Forward; EB2 &amp; EB3 China Stays The Same – Visa Office On Priority Dates, Demand, And Predictions - Legal 500 (also reported by 3 other outlets)</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">80.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMinAJBVV95cUxOdVEta2YwSGJjdEdiMjdjNE5fSzN3eFVSZGtVMkpETVBsR0lCc1BMaHVBTGUyN2RlXzRlWG41bXdWdzY1N0pzRm1YTk8xQWsyNndEd1VNTF9aR1ZHeC02eG05SENJWEFWbGVsRUo3eUkzUkRheW9KSXVsYnBnclA0X3FjR3c5Sy1FR01OUm5tWjlRaklZMlI0Z1FyT2VkV3A1clFRdmNZc3o0UVNjZk5ScHJQZUh6VkJOOFFvUWtxS0I4MmtwUTAzel96VXdJVDB4elB3YUJqOHowYjNOTU5Pd01ockdlN0Y1elBHU2IyTVJCRVVuVjVqWk5GLXlDRnd1MnhxU04tV19PSVRDX0tlb2dienFuTGtyVlQ0dtIBogJBVV95cUxQbXZ4TzJ3N0pmaXVIN1ZXdzc5bFlNci1Nd2VFclREdTFXeDEtZ2RNMmc0WmdMZFNjdXFQUWFLQmdxM0N0WWcyeENKS1pRdWg4ZXFQbERaOWlTOFZ3YjJadXk4Z1loYklTZjlYX2tUcFlYbGk5TW5YOHhXSDNPN2tCNHl6UFdmYkpuSkJCaTFpSFo5M3FGLWdmNkMxLU1BN3lMLXVEc24ySU9XeWFMZFRjc05QZkJ3cHBEb0ZyS0pOaTQwcExMc0JsMnhzVUZJUFhZbW5BTk9HcU5COXk2REtNeXVGYndXM3cycmE1aGI5RDUyeTF1MW4zU1FtcGdVTm1KUlJBb0M5U3RvOWJ3TUVzemMyN3luTVNBTUVMTWZySnN0UQ?oc=5">Green Card update: Good news for Indians as Final Action Dates advance for EB-1, EB-2, EB-3 in January 20 - The Times of India</a></span>
+</div>
+<div class="item-meta">The Times of India | 2026-12-24</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">81.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMivwJBVV95cUxQOHhMbHNFMUFVaHJwUWRjSUtaQUxyckM2c25RQmxoTVZYeTJnb2xRVWhUMm9nVkk1d1VZZF9EM29jcXR1QWExN1RUWm9ud1RFRWtCVVM0SkVNSm1HRENUR05vRk1jR3JHMERoalNfQ1NoRUZwRzFIbHE5QkNOUFR5ellRTVBDV2dQSXVVeVBFc2MyNDhsM2FkS3F6WWswejBFS1UwTGI1bG1uelMxdl8tbl9UdG5VeFhEMTVqb2Fpd0dEZUtBZXE0ZWF6aWJHM3VjbVducFlIVHpVektCMFhsbF9sWWFiaDlmZkJnN3dLSkVOSmR6elZHVXNkTWJRT3kyd2UxdnFNWUR4bkhrcXdfOXdjQjVqZFZ2NEZqbjJhdFpYak5EcGpydFJWU3lYZ2NvVzF6QTNqYWgzN3pSYzNZ?oc=5">China EB3 Retrogresses Significantly; No Change In EB2 India/China; F2A Moves Ahead Quickly – Visa Office On Priority Dates, Demand, And Predictions - Legal 500</a></span>
+</div>
+<div class="item-meta">Legal 500 | 2026-12-22</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">82.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMikwNBVV95cUxQbGJpSkdUYk5wX0tEMTdEU1NLYWRVWklGUGFDdkRIVS10TzgxejA5NVVxSkJCQUVxMDVOVThGdUN6a21yWFRBVjlSMW4zMTlOM1VsOEV2X2hsTU1MREoxV3JyODY1eEllNGxtbXhGQllXRlllLURSbGhVekdYenJPZ3BaZDdDa0ltTlE0VmVxNVRVNGNneXR0a01Pemh5OE1XMW1UWWRrMzNoQzFIS0QwOUppRXNXbmRDdmVvUDJPNEluVkNLQklQTGZBamlvSGl6ZGZZSTJ6UXBPcm5FT2o2MmJiRlk3RHdYMW9zREZTazVzY1dVWXJuZUpzMFBtY1VDZ1VGT2ZWRjVBQ1h4eTFNWk91cWJjcGljcGh2SUsxd2RBOVF2LUM5RGhLOXZrOVp3Y3J3QkZscmxTd2Job1NwRnFrWXVkMW5sdjA0Ujc4cTB5a195R0Npc21tX3VrUlEwZlN4VFFzYUI4TGVXZmZlLUI0d0NKR3kzRjdZckhhZkFKZHFhY1QxRkRVcFhzQWJuYnlv?oc=5">Immigrant Visa Processing Changes – EB2 Worldwide Will Become Current In Oct; EB2/3 China And EB2 India To Advance In October; EB3 India May Advance Slowly; Visa Office On Priority Dates, Demand, And Predictions - Legal 500</a></span>
+</div>
+<div class="item-meta">Legal 500 | 2026-12-17</div>
+<div class="item-summary">Immigrant Visa Processing Changes – EB2 Worldwide Will Become Current In Oct; EB2/3 China And EB2 India To Advance In October; EB3 India May Advance Slowly; Visa Office On Priority Dates, Demand, And Predictions - Legal 500 (also reported by 1 other outlet)</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">83.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMi3AFBVV95cUxPc2ZtMHpTRXBZN0haWHplN3FHTjRNdEozQk1xcGpFdy1yX2RvdHdHWURrbmItWVFISV8wQmVEb2NwWmc0U0hPTVhISElmV05zSjRBOUI5NDFTWTBSMktGTDdTQ2V3U3U3NlpNRFA3TkNoZXdaQ3ZWbnNBczhibkh4c3dhRFFWMVo4QW5SYjYtdU9yUFNYVkRBakZ4NXI4aXVKbUxTdGkxYkFITm12WDFpNkpqM0dRYmNOX2l6MXFkcHJKS24xZmswREtaTHd3dDVzazE2UTU3bVpmTV9o0gHiAUFVX3lxTE9EQ0MycHRnQ2FpOFZQekJWX0NxeDlqdmRnMHY2Z2diU193TXpaRkhfeWxvZkhyV0pJMFpaUTJLeDRXMkFMN2RBTW8tT2ZvWmhJc19Dc3RrQWxzYlo3UDdURHpERzkzeGtXYlVWSk1Lak5Hd1M4VGlkZGNZMWNKWmczR1gta1dXdGZnVmN3YjVfWnllVF9udnlBTU5yXzRRVUJSY0lfVG5uM0xyOC1IbzZCQ1lQemcxWVczYzJUZFVXWHdTWmZPY3NoLWFWNGdrVHZtd09oSGJUME5ZNFBDaXlsUFE?oc=5">77,329 Indians in US green card queue: Which categories have the biggest backlog? - The Economic Times</a></span>
+</div>
+<div class="item-meta">The Economic Times | 2026-12-04</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">84.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMimgFBVV95cUxOcVpuRjQ3Z09BcG5aUVFTNWlBS1h2MXBpNlEtcVpQMDlDYlNEYjVCblVOTkIyUmJ6OVpBWlNoM1RoSHlBY2RKTGtYcUpnMk90WE9abUNnTG9LaW5VTEIyMU1VbGRXWlNSWV9aNElNRHFkYkF0aEk0UHJLcFpWTmg2b0lfVDhhZkF0bXFoVDBKTFh3RlpaRFBLbE9n?oc=5">Employment-Based Immigration Backlog Exceeds 1.2 Million People - Cato Institute</a></span>
+</div>
+<div class="item-meta">Cato Institute | 2026-12-19</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">85.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTFBPMGpQbHNTM2gxby0xZjJPcmtfb3poWTVudmtadHMxenJxQS02ZGxFdW1aZUc4RXAwQVZVYXo5RDliRFVVTnRDa1hlalNSMDJ1NU5HTDlKTzZKRjhLNUlINWJ3eVZiWDVVS00wRg?oc=5">USCIS says green card applicants must use the Dates for Filing chart - qz.com</a></span>
+</div>
+<div class="item-meta">qz.com | 2026-12-23</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">86.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTE5TSHFhTTBGOFdPRTFmT05QVTl6SFpRTGU4ZUZ6cjM4UWNORFRSU0FhQzZMak1VcXZqTWRINTdBSHNOVEtzdW1BSnlwTlVvTFhQZTZTZEVYcEx1UHItbDZR?oc=5">Priority Date in Immigration - December 2026 - Lluis Law</a></span>
+</div>
+<div class="item-meta">Lluis Law | 2026-12-03</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+<div class="item">
+<div class="item-header">
+<span class="item-num">87.</span>
+<span class="item-headline"><a href="https://news.google.com/rss/articles/CBMi0AFBVV95cUxNd0NHRHY3SGVrbzd1NnpFNWZfMzBfOW9QaUc3VGZKbk1jMUxxY0NMMGFDaml1Ym1uZFBCZFpkNW83Z2ZBTnA5YTRFcDhmakVIb1FCUG04anhxcUh2OVFzSldxVzh1OFN0WFAxRVRSbFJVV05FWlo0Z21qcGt1cVVHUUh5QU1jdThYRmc2QWJjWXRfMUx1Um5TdGNCd21KT3dIM3Q5bk5vNkVLUk9DUmRXcU9zeTh0NWdBQlN0bEdqelRoZDl5ZVZnaEh0aHJrNGpH0gHXAUFVX3lxTFBnc1kwME40SWpUSkNoU2kxbjRCcE0zTklGVGJ2OXdKc1ZDb1NmWENVSzJOclhiRy1LYUF3cXpZcTFTbTJPOEFJUjA4UEpxNjZGYUZPcEpGeHk4cFVIVFpTbWJwVHBJVEpTdTdMc0hiMlhlbk5lUDFTOUFQQ1hURlJkSkJPbFp0S281YmdhY3JIQ2hQam56Zi1KRVpvcGRITkV3OUpXSGpMUlBLT1p5WmtDNVpnT1UxNnBNdDViWE93b0luMmJGMlNVOGpYaTVNVzB3YlR5aTRN?oc=5">77,329 Indian employment-based green card applications pending with USCIS - The Financial Express</a></span>
+</div>
+<div class="item-meta">The Financial Express | 2026-12-03</div>
+<div class="item-badges">
+<span class="conf-badge conf-low">Tier 3 · Low confidence</span>
+</div>
+</div>
+</div>
+<footer>Generated by the green card tool daily monitor. Not legal advice.</footer>
+</div></body></html>
